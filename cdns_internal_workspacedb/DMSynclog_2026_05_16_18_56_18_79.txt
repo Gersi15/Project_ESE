@@ -1,0 +1,8 @@
+[INFO][2026:05:16-18:56:18:147] - Number of files added:15
+[INFO][2026:05:16-18:56:18:148] - Number of files deleted:0
+[INFO][2026:05:16-18:56:18:149] - Folder Path:C:/Users/User/Desktop/ESE_Workspace/workspace
+[INFO][2026:05:16-18:56:18:162] - Home:C:\Users\User\AppData\Roaming\SPB_Data
+[INFO][2026:05:16-18:56:18:163] - UserName:s337081@studenti.polito.it
+[INFO][2026:05:16-18:56:18:163] - Server is running @ http://0.0.0.0:59403 at time : Sat May 16 2026 18:56:17 GMT+0200 (Central European Summer Time) Tool:Capture
+[INFO][2026:05:16-18:56:18:164] - Port:59403 Cloud Server - https://pcb.cadence.com
+[INFO][2026:05:16-18:56:18:165] - Logging State: OFF

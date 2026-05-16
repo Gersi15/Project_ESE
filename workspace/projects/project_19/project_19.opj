@@ -1,0 +1,123 @@
+(ExpressProject "Project_19"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "25.1 S030 (4414069)  [3/25/2026]-[05/16/26]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File
+         "C:\Users\User\Desktop\ESE_Workspace\workspace\libraries\LIBRARY.OLB"
+        (Type "Schematic Library")))
+    ("Allegro Netlist Directory" "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\project_19.DSN"
+      (Type "Schematic Design")
+      (DisplayName ".\project_19.DSN"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (Sort User)
+    (File ".\PROJECT_19_OUTPUT\BOM.SCH.CSV"
+      (Type "Report")
+      (DisplayName ".\PROJECT_19_OUTPUT\BOM.SCH.CSV")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (MPSSessionName "User")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "c:\users\user\desktop\ese_workspace\workspace\projects\project_19\project_19.DSN")
+      (Path "Design Resources"
+         "c:\users\user\desktop\ese_workspace\workspace\projects\project_19\project_19.DSN"
+         "SCHEMATIC1")
+      (Path "Design Resources"
+         "c:\users\user\desktop\ese_workspace\workspace\projects\project_19\project_19.DSN"
+         "Design Cache")
+      (Path "Design Resources" "Library")
+      (Path "Design Resources" "Library"
+         "C:\Users\User\Desktop\ESE_Workspace\workspace\libraries\LIBRARY.OLB")
+      (Path "Outputs")
+      (Select "Design Resources"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 835"))
+      (Tab 0))
+    (Doc
+      (Type "COrPrmBrowserDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1674 24 876"))
+      (Path
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (Package "RESISTOR")
+      (PartType "1"))
+    (Doc
+      (Type "COrPrmBrowserDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 5 1674 24 876"))
+      (Path
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (Package "INDUCTOR")
+      (PartType "1"))
+    (Doc
+      (Type "COrPrmBrowserDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 5 1674 24 876"))
+      (Path
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (Package "CRYSTAL OSCILLATOR 1")
+      (PartType "1")))
+  (PartMRUSelector
+    ("Crystal Oscillator 2"
+      (FullPartName "Crystal Oscillator 2.Normal")
+      (LibraryName
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (DeviceIndex "0"))
+    ("Crystal Oscillator 1"
+      (FullPartName "Crystal Oscillator 1.Normal")
+      (LibraryName
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (DeviceIndex "0"))
+    (Microcontroller
+      (FullPartName "Microcontroller.Normal")
+      (LibraryName
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (DeviceIndex "0"))
+    (Antenna
+      (FullPartName "Antenna.Normal")
+      (LibraryName
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (DeviceIndex "0"))
+    (Inductor
+      (FullPartName "Inductor.Normal")
+      (LibraryName
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (DeviceIndex "0"))
+    (Capacitor
+      (FullPartName "Capacitor.Normal")
+      (LibraryName
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (DeviceIndex "0"))
+    (VCC_BAR
+      (LibraryName "C:\CADENCE\ORCADX_25.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (Resistor
+      (FullPartName "Resistor.Normal")
+      (LibraryName
+         "C:\USERS\USER\DESKTOP\ESE_WORKSPACE\WORKSPACE\LIBRARIES\LIBRARY.OLB")
+      (DeviceIndex "0"))
+    (GND
+      (LibraryName "C:\CADENCE\ORCADX_25.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))))

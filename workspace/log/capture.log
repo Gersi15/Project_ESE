@@ -1,0 +1,304 @@
+[18:55:18.174273] Periodic Lic check successful
+[18:55:18.174281] Feature usage summary:
+[18:55:18.174282] OrCAD_X_Professional_Plus  
+PATH VARIABLE
+
+C:\Cadence\OrCADX_25.1\share\orApps\OrCaptureApp\..\..\..\tools\bin
+C:\Cadence\OrCADX_25.1/tools/jre/bin/client
+C:\Cadence\OrCADX_25.1\tools\bin\
+C:\Windows\system32
+C:\Windows
+C:\Windows\System32\Wbem
+C:\Windows\System32\WindowsPowerShell\v1.0\
+C:\Windows\System32\OpenSSH\
+C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR
+C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common
+C:\Users\User\AppData\Local\Microsoft\WindowsApps
+
+SESSION LOG
+
+ERROR:Could not launch sync utility.Check in Window Task Manager if an instance of sync utility running,if notRun capStartSyncUtility in Capture Tcl Command window to restart it.INI File Location:C:\Users\User\AppData\Roaming\SPB_Data\cdssetup\OrCAD_Capture/25.1.0/Capture.iniComponent Cache:1Could not find c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.dsnINFO(ORCAP-2361): Saved c:\tmp\fulladder\fulladder.opj at location c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.opjINFO(ORCAP-2361): Saved c:\tmp\fulladder\fulladder.dsn at location c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.DSNERROR(ORCAP-2360): Not able to save c:\tmp\fulladder\fulladder.drc at location c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.drcINFO(ORCAP-2359): Copied File from c:\tmp\fulladder\fulladder.xrf to c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.xrfINFO(ORCAP-2359): Copied File from c:\tmp\fulladder\fulladder_output\bom.sch.csv to c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\FULLADDER_OUTPUT\BOM.SCH.CSVINFO(ORCAP-2359): Copied File from c:\tmp\fulladder\fulladder.bom to c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.bomINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\FULLADDER_OUTPUT\BOM.SCH.CSV to .\FULLADDER_OUTPUT\BOM.SCH.CSVINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\fulladder.xrf to .\fulladder.xrfINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\fulladder.bom to .\fulladder.bomINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\fulladder.dsn to .\fulladder.DSNINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\fulladder.drc to .\fulladder.drc
+COMMAND WINDOW
+
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/AltiumTranslator.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/Copilot.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/OrPFMConnectorAppInit.tcl
+Ignored explicit loading of orDB_Dll package
+Ignored explicit loading of orDB_Dll package
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/OrPSpiceServerClientOperation.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAdvancedAnnotationInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAdvancedSaveInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAnnotateHBlockPageInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAppLaunchMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAssociatePSpiceModel.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoAddOnModels.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDRCConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDemoBrowser.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDesignDifference.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDesignMarkupEvents.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDesignView.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoFileOperationUtil.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoFindAndReplace.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoISCFExport.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoLiveBOM.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoMarkup.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoNewPcbEditorBoard.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoOrCloudSync.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoOrcadxSoftwareUpdateUI.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPDFExport.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppAND.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlAND.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlBUF.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlConstant.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlDigitalSources.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlOR.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlTFF.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlXOR.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppOR.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlBJT.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlBUF.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlConstant.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlCounter.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlDigitalSources.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlDiode.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlIGBT.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlJFET.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlMOSFET.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlPassives.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlRegister.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlTFF.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlXOR.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlZener.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPartSearch.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPcbEco.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPcbEcoSetup.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPcbReportMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPulseLoad.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoSymbolExtractor.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoTISupport.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoXMLImportExport.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoXProbeEvents.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoorEventTracker.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoorTISoftwareUpdateUI.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoorUnifiedCIS.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutopspSimSetting.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCEFInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCISBOMGenerationOnSave.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCMConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCadenceLoginUI.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCheckPackageOnPartWindowClose.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCloseAllChildWindows.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCloudMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCommunicationServerInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCustomDRCInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCustomPageCreationUtilInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCustomizeNetONLInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCustomizePageInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capDRCConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capDevicePinMismatchInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capDiffAndMergeInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFileManager.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFindAndReplaceInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFindWindowExtension.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFindWndConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFootprintViewer.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capHangingWiresInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capHybridTestInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capInvalidPinNumberInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capLibraryCorrectionInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capMorePreferences.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capNewComponent.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capObjectAlignmentInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capOpenLibDesignListInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capOrCADStartPage.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capOverlapWiresInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpPartPick.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppA.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppCapacitor.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppInductor.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppPowerDiode.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppPowerMosfet.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppSwitch.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppTVS.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppTransformer.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppVCO.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppZener.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelBrowser.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpicePWLExtractorApp.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceServerClient.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceServerClientOperation.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceSourceApp.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPWLInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPartReferencePrefixMismatchInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPhysicalShortedPackShortInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPortPinMismatchInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capProcessDRCInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capProjectManager.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPspiceModelingAppFrameworkInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capReplacePathCacheUtilInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capSharedWorkspace.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capShortedDiscretePartInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capStartPage.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capSymbolEditorConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capTCLMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capTI_URLDownload.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capULLoginUI.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capUnifiedSearch.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capWebPageActions.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capWorkspaceDashboard.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capWorkspaceMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/caplearningresources.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/cappspicemodelappled.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orDumpPageImage.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orEagleImportInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orFlowInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orPrmAutomationInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orSyncUtilHttp.tcl
+
+
+
+Lic Summary:
+[18:57:25.289018] Cdslmd servers:C:\Users\User\AppData\Roaming\Cadence\VBL\SPB\license\license.txt
+[18:57:25.813656] Feature usage summary:
+[18:57:25.813656] OrCAD_X_Professional_Plus  
+SESSION LOG
+
+ERROR:Could not launch sync utility.Check in Window Task Manager if an instance of sync utility running,if notRun capStartSyncUtility in Capture Tcl Command window to restart it.INI File Location:C:\Users\User\AppData\Roaming\SPB_Data\cdssetup\OrCAD_Capture/25.1.0/Capture.iniComponent Cache:1Could not find c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.dsnINFO(ORCAP-2361): Saved c:\tmp\fulladder\fulladder.opj at location c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.opjINFO(ORCAP-2361): Saved c:\tmp\fulladder\fulladder.dsn at location c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.DSNERROR(ORCAP-2360): Not able to save c:\tmp\fulladder\fulladder.drc at location c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.drcINFO(ORCAP-2359): Copied File from c:\tmp\fulladder\fulladder.xrf to c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.xrfINFO(ORCAP-2359): Copied File from c:\tmp\fulladder\fulladder_output\bom.sch.csv to c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\FULLADDER_OUTPUT\BOM.SCH.CSVINFO(ORCAP-2359): Copied File from c:\tmp\fulladder\fulladder.bom to c:\users\user\appdata\roaming\spb_data\cdssetup\workspace\projects\fulladder\fulladder.bomINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\FULLADDER_OUTPUT\BOM.SCH.CSV to .\FULLADDER_OUTPUT\BOM.SCH.CSVINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\fulladder.xrf to .\fulladder.xrfINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\fulladder.bom to .\fulladder.bomINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\fulladder.dsn to .\fulladder.DSNINFO(ORCAP-2368): Updated path in design/project from c:\tmp\fulladder\fulladder.drc to .\fulladder.drc
+COMMAND WINDOW
+
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/AltiumTranslator.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/Copilot.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/OrPFMConnectorAppInit.tcl
+Ignored explicit loading of orDB_Dll package
+Ignored explicit loading of orDB_Dll package
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/OrPSpiceServerClientOperation.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAdvancedAnnotationInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAdvancedSaveInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAnnotateHBlockPageInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAppLaunchMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAssociatePSpiceModel.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoAddOnModels.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDRCConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDemoBrowser.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDesignDifference.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDesignMarkupEvents.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoDesignView.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoFileOperationUtil.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoFindAndReplace.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoISCFExport.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoLiveBOM.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoMarkup.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoNewPcbEditorBoard.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoOrCloudSync.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoOrcadxSoftwareUpdateUI.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPDFExport.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppAND.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlAND.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlBUF.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlConstant.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlDigitalSources.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlOR.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlTFF.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppMdlXOR.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppOR.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlBJT.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlBUF.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlConstant.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlCounter.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlDigitalSources.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlDiode.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlIGBT.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlJFET.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlMOSFET.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlPassives.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlRegister.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlTFF.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlXOR.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPSpiceModelAppPwlZener.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPartSearch.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPcbEco.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPcbEcoSetup.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPcbReportMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoPulseLoad.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoSymbolExtractor.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoTISupport.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoXMLImportExport.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoXProbeEvents.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoorEventTracker.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoorTISoftwareUpdateUI.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutoorUnifiedCIS.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capAutopspSimSetting.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCEFInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCISBOMGenerationOnSave.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCMConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCadenceLoginUI.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCheckPackageOnPartWindowClose.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCloseAllChildWindows.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCloudMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCommunicationServerInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCustomDRCInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCustomPageCreationUtilInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCustomizeNetONLInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capCustomizePageInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capDRCConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capDevicePinMismatchInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capDiffAndMergeInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFileManager.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFindAndReplaceInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFindWindowExtension.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFindWndConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capFootprintViewer.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capHangingWiresInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capHybridTestInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capInvalidPinNumberInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capLibraryCorrectionInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capMorePreferences.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capNewComponent.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capObjectAlignmentInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capOpenLibDesignListInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capOrCADStartPage.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capOverlapWiresInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpPartPick.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppA.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppCapacitor.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppInductor.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppPowerDiode.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppPowerMosfet.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppSwitch.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppTVS.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppTransformer.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppVCO.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelAppZener.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceModelBrowser.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpicePWLExtractorApp.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceServerClient.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceServerClientOperation.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPSpiceSourceApp.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPWLInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPartReferencePrefixMismatchInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPhysicalShortedPackShortInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPortPinMismatchInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capProcessDRCInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capProjectManager.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capPspiceModelingAppFrameworkInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capReplacePathCacheUtilInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capSharedWorkspace.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capShortedDiscretePartInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capStartPage.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capSymbolEditorConfigInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capTCLMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capTI_URLDownload.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capULLoginUI.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capUnifiedSearch.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capWebPageActions.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capWorkspaceDashboard.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/capWorkspaceMenu.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/caplearningresources.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/cappspicemodelappled.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orDumpPageImage.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orEagleImportInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orFlowInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orPrmAutomationInit.tcl
+Loading C:/Cadence/OrCADX_25.1/tools/capture/tclscripts/capAutoLoad/orSyncUtilHttp.tcl
+
+
