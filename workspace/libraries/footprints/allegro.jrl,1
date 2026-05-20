@@ -1,0 +1,145 @@
+\t (00:00:03) allegro 25.1 S030 (4414069) [3/25/2026] Windows SPB 64-bit Edition
+\t (00:00:03)     Journal start - Mon May 18 14:08:28 2026
+\t (00:00:03)         Host=WINDOWS-MPOJ8Q6 User=User Pid=19068 CPUs=4
+\t (00:00:03) CmdLine= c:\cadence\orcadx_25.1\tools\bin\allegro.exe C:\Cadence\Project_ESE\workspace\libraries\footprints\MAX1555.dra
+\t (00:00:03) 
+\t (00:00:03) Loading axlcore.cxt 
+\t (00:00:06) Opening existing design...
+\i (00:00:06) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged MAX1555
+\d (00:00:06) Design opened: C:/Cadence/Project_ESE/workspace/libraries/footprints/MAX1555.dra
+\i (00:00:07) trapsize 836
+\i (00:00:07) trapsize 888
+\i (00:00:07) trapsize 947
+\i (00:00:07) trapsize 888
+\i (00:00:07) trapsize 836
+\i (00:00:07) trapsize 836
+\i (00:00:08) generaledit 
+\t (00:00:08) [14:08:32.381130] Periodic Lic check successful
+[14:08:32.905419] Feature usage summary:
+
+\i (00:00:10) zoom in 1 
+\i (00:00:10) setwindow pcb
+\i (00:00:10) zoom in 0.2237 -0.7191
+\i (00:00:10) trapsize 418
+\i (00:00:10) zoom in 1 
+\i (00:00:10) setwindow pcb
+\i (00:00:10) zoom in -0.2090 -0.7190
+\i (00:00:10) trapsize 209
+\i (00:00:11) zoom out 1 
+\i (00:00:11) setwindow pcb
+\i (00:00:11) zoom out -0.2090 -0.7190
+\i (00:00:11) trapsize 418
+\i (00:00:12) zoom in 1 
+\i (00:00:12) setwindow pcb
+\i (00:00:12) zoom in -0.2090 -0.7189
+\i (00:00:12) trapsize 209
+\i (00:00:12) zoom in 1 
+\i (00:00:12) setwindow pcb
+\i (00:00:12) zoom in -0.2090 -0.7189
+\i (00:00:12) trapsize 105
+\i (00:00:15) zoom in 1 
+\i (00:00:15) setwindow pcb
+\i (00:00:15) zoom in -0.2090 -0.7189
+\i (00:00:15) trapsize 52
+\i (00:00:15) zoom in 1 
+\i (00:00:15) setwindow pcb
+\i (00:00:15) zoom in -0.2089 -0.7188
+\i (00:00:15) trapsize 26
+\i (00:00:15) zoom in 1 
+\i (00:00:15) setwindow pcb
+\i (00:00:15) zoom in -0.2089 -0.7188
+\i (00:00:15) trapsize 13
+\i (00:00:15) zoom in 1 
+\i (00:00:15) setwindow pcb
+\i (00:00:15) zoom in -0.2089 -0.7188
+\i (00:00:15) trapsize 7
+\i (00:00:15) zoom in 1 
+\i (00:00:15) setwindow pcb
+\i (00:00:15) zoom in -0.2089 -0.7188
+\i (00:00:15) trapsize 3
+\i (00:00:15) zoom in 1 
+\i (00:00:15) setwindow pcb
+\i (00:00:15) zoom in -0.2089 -0.7188
+\i (00:00:15) trapsize 2
+\i (00:00:16) zoom out 1 
+\i (00:00:16) setwindow pcb
+\i (00:00:16) zoom out -0.2089 -0.7187
+\i (00:00:16) trapsize 3
+\i (00:00:16) zoom out 1 
+\i (00:00:16) setwindow pcb
+\i (00:00:16) zoom out -0.2090 -0.7187
+\i (00:00:16) trapsize 7
+\i (00:00:16) zoom out 1 
+\i (00:00:16) setwindow pcb
+\i (00:00:16) zoom out -0.2090 -0.7187
+\i (00:00:16) trapsize 13
+\i (00:00:16) zoom out 1 
+\i (00:00:16) setwindow pcb
+\i (00:00:16) zoom out -0.2089 -0.7187
+\i (00:00:16) trapsize 26
+\i (00:00:16) zoom out 1 
+\i (00:00:16) setwindow pcb
+\i (00:00:16) zoom out -0.2089 -0.7187
+\i (00:00:16) trapsize 53
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out -0.2088 -0.7186
+\i (00:00:17) trapsize 105
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out -0.2089 -0.7186
+\i (00:00:17) trapsize 210
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out -0.2088 -0.7187
+\i (00:00:17) trapsize 420
+\i (00:00:17) zoom out 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom out -0.2349 -0.7186
+\i (00:00:17) trapsize 836
+\i (00:00:18) zoom in 1 
+\i (00:00:18) setwindow pcb
+\i (00:00:18) zoom in 0.2237 -0.7191
+\i (00:00:18) trapsize 418
+\i (00:00:20) zoom in 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom in 0.4766 0.8696
+\i (00:00:20) trapsize 209
+\i (00:00:21) zoom in 1 
+\i (00:00:21) setwindow pcb
+\i (00:00:21) zoom in 0.4766 0.8697
+\i (00:00:21) trapsize 105
+\i (00:00:21) zoom in 1 
+\i (00:00:21) setwindow pcb
+\i (00:00:21) zoom in 0.4766 0.8697
+\i (00:00:21) trapsize 52
+\i (00:00:22) zoom in 1 
+\i (00:00:22) setwindow pcb
+\i (00:00:22) zoom in 0.4767 0.8697
+\i (00:00:22) trapsize 26
+\i (00:00:23) zoom out 1 
+\i (00:00:23) setwindow pcb
+\i (00:00:23) zoom out 0.4767 0.8698
+\i (00:00:23) trapsize 52
+\i (00:00:23) zoom out 1 
+\i (00:00:23) setwindow pcb
+\i (00:00:23) zoom out 0.4768 0.8697
+\i (00:00:23) trapsize 105
+\i (00:00:23) zoom out 1 
+\i (00:00:23) setwindow pcb
+\i (00:00:23) zoom out 0.4767 0.8698
+\i (00:00:23) trapsize 209
+\i (00:00:23) zoom out 1 
+\i (00:00:23) setwindow pcb
+\i (00:00:23) zoom out 0.4767 0.8698
+\i (00:00:23) trapsize 418
+\i (00:00:41) cns onlinedrc 
+\i (00:00:41) updateport SearchPane
+\i (00:00:41) generaledit 
+\i (00:00:51) trapsize 297
+\i (00:01:12) exit 
+\t (00:01:12) Lic Summary:
+[14:09:37.522537] Cdslmd servers:C:\Users\User\AppData\Roaming\Cadence\VBL\SPB\license\license.txt
+[14:09:37.523112] Feature usage summary:
+
+\t (00:01:12)     Journal end - Mon May 18 14:09:37 2026

@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : flash_prova_ina333.dra                        )
+(    Software Version : 25.1S030                                      )
+(    Date/Time        : Tue May 19 23:47:02 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: FLASH
+    Directory = C:/Cadence/Project_ESE/workspace/libraries/footprints
+    Name      = flash_prova_ina333.fsm
+    User      = User
+    Machine   = WINDOWS-MPOJ8Q6
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

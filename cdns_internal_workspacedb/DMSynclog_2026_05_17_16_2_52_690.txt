@@ -1,0 +1,8 @@
+[INFO][2026:05:17-16:2:52:777] - Number of files added:17
+[INFO][2026:05:17-16:2:52:790] - Number of files deleted:0
+[INFO][2026:05:17-16:2:52:794] - Folder Path:C:/Cadence/Project_ESE/workspace
+[INFO][2026:05:17-16:2:52:844] - Home:C:\Users\User\AppData\Roaming\SPB_Data
+[INFO][2026:05:17-16:2:52:845] - UserName:s343454@studenti.polito.it
+[INFO][2026:05:17-16:2:52:854] - Server is running @ http://0.0.0.0:49873 at time : Sun May 17 2026 16:02:52 GMT+0200 (Ora legale dell’Europa centrale)
+[INFO][2026:05:17-16:2:52:867] - Port:49873 Cloud Server - https://pcb.cadence.com
+[INFO][2026:05:17-16:2:52:886] - Logging State: OFF

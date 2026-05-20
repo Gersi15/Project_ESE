@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : smd_square_3d45_flash.dra                     )
+(    Software Version : 25.1S030                                      )
+(    Date/Time        : Wed May 20 00:49:29 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: FLASH
+    Directory = C:/Cadence/Project_ESE/workspace/libraries/footprints
+    Name      = smd_square_3d45_flash.fsm
+    User      = User
+    Machine   = WINDOWS-MPOJ8Q6
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+
