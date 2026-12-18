@@ -1,0 +1,22 @@
+=== colpo 30 V (AHIT tale da avere Vd = 30.0 V picco) ===
+  V(PZP)   min/max :  -13.330 /  +16.630 V
+  V(PZN)   min/max :  -13.330 /  +16.630 V
+  V(clamp) min/max :  -0.4906 /  +3.7910 V  (AN:  -0.4907 /  +3.7910)
+  I(R_PZ) picco    : 1.284 mA
+  V(INAOUT) min/max:  +0.4634 /  +3.2770 V
+  V(AFEOUT) min/max:  +1.3270 /  +3.2740 V
+  V(VREF)  min/max :  +1.6500 /  +1.6550 V
+=== colpo 50 V (AHIT tale da avere Vd = 50.0 V picco) ===
+  V(PZP)   min/max :  -23.370 /  +26.590 V
+  V(PZN)   min/max :  -23.290 /  +26.670 V
+  V(clamp) min/max :  -0.4922 /  +3.7920 V  (AN:  -0.4923 /  +3.7920)
+  I(R_PZ) picco    : 2.288 mA
+  V(INAOUT) min/max:  +0.0706 /  +3.2770 V
+  V(AFEOUT) min/max:  +0.9355 /  +3.2740 V
+  V(VREF)  min/max :  +1.6500 /  +1.6550 V
+  (50 V) AP entro +-50.0 mV da 1.65 dopo t = 17.22 ms  (15.7 ms dopo il colpo)
+  (50 V) AP entro +-16.5 mV da 1.65 dopo t = 21.59 ms  (20.1 ms dopo il colpo)
+  (50 V) INAOUT entro +-50.0 mV da 1.65 dopo t = 22.00 ms  (20.5 ms dopo il colpo)
+  (50 V) INAOUT entro +-16.5 mV da 1.65 dopo t = 22.00 ms  (20.5 ms dopo il colpo)
+  afe_30V: coda 9-16 ms: amp(INAOUT)=1222.5 mV amp(AFEOUT)=866.0 mV  ->  rapporto 0.708 (teoria @4.6kHz: 0.844)
+  afe_50V: coda 9-16 ms: amp(INAOUT)=1559.2 mV amp(AFEOUT)=1096.5 mV  ->  rapporto 0.703 (teoria @4.6kHz: 0.844)

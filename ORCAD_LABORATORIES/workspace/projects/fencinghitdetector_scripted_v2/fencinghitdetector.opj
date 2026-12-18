@@ -1,0 +1,65 @@
+(ExpressProject "FencingHitDetector"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/18/26]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File
+         "C:\ORCAD_LABORATORIES\workspace\libraries\symbols\FENCING_LIB_v2.OLB"
+        (DisplayName
+           "C:\ORCAD_LABORATORIES\workspace\libraries\symbols\FENCING_LIB_v2.OLB")
+        (Type "Schematic Library")))
+    (Allegro Netlist Directory "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\FENCINGHITDETECTOR.DSN"
+      (Type "Schematic Design")
+      (DisplayName ".\FENCINGHITDETECTOR.DSN"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\FENCINGHITDETECTOR_OUTPUT\BOM.SCH.CSV"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (MPSSessionName "User")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "C:\Cadence\ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v2\FENCINGHITDETECTOR.DSN")
+      (Path "Design Resources"
+         "C:\Cadence\ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v2\FENCINGHITDETECTOR.DSN"
+         "SCHEMATIC1")
+      (Path "Outputs")
+      (Select "Design Resources"
+         "C:\Cadence\ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v2\FENCINGHITDETECTOR.DSN"
+         "SCHEMATIC1" "01_POWER"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 169 0 594"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1321 24 612")
+        (Scroll "147 0")
+        (Zoom "130")
+        (Occurrence "/"))
+      (Path
+         "C:\CADENCE\ESE\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V2\FENCINGHITDETECTOR.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "01_POWER"))))

@@ -1,0 +1,62 @@
+(ExpressProject "FencingHitDetector"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/18/26]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (Allegro Netlist Directory "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (File ".\fencinghitdetector.dsn"
+      (Type "Schematic Design")))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\FENCINGHITDETECTOR_OUTPUT\BOM.SCH.CSV"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (MPSSessionName "User")
+  (PartMRUSelector
+    (ALD1701/AL
+      (FullPartName "ALD1701/AL.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\PSPICE\ADV_LIN.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "C:\Cadence\ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector\1\fencinghitdetector.dsn")
+      (Path "Design Resources"
+         "C:\Cadence\ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector\1\fencinghitdetector.dsn"
+         "SCHEMATIC1")
+      (Path "Outputs")
+      (Select "Design Resources" "Library"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 594"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1290 24 612")
+        (Scroll "-141 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "C:\CADENCE\ESE\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR\1\FENCINGHITDETECTOR.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1"))))

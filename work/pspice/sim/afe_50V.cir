@@ -1,0 +1,56 @@
+* ============================================================================
+* Fencing Hit Detector - front-end analogico (02_PIEZO_AFE) - TRANSIENT
+* generato da gen_afe_cir.py   AHIT=41.67 V   tstop=22m
+* ============================================================================
+.INC ina333.lib
+.INC opax333.lib
+.INC bav99.lib
+
+* ---- alimentazione (rampa: il transitorio parte da 0 con UIC, niente bias) ----
+V33   V3V3 0 PULSE(0 3.3 0 20u 20u)
+
+* ---- piezo: modello di van Dyke  (C0 || [Rm-Lm-Cm + sorgente del colpo]) ----
+* il colpo parte a T0 (dopo l'assestamento dell'accensione) tramite VGATE
+VGATE GATE 0 PULSE(0 1 1.5m 30u 30u 1 100)
+C0    PZP PZN 16n
+RM1   PZP M1 250
+LM1   M1  M2 0.2595
+EHIT  M2  M3 VALUE = { V(GATE) * 41.67 * sin(2*PI*4600*(TIME-1.5m)) * exp(-(TIME-1.5m)/2m) }
+CM1   M3  PZN 4.613n
+
+* ---- rete d'ingresso -------------------------------------------------------
+RPZ1  PZP AP 10k
+RPZ2  PZN AN 10k
+RBIAS1 AP VREFF 100k
+RBIAS2 AN VREFF 100k
+CCM1  AP 0 100p
+CCM2  AN 0 100p
+
+* ---- clamp BAV99 (un package per linea: pin3 = segnale, pin1 = GND, pin2 = 3V3) ----
+XDH_P  AP  V3V3 BAV99
+XDL_P  0   AP   BAV99
+XDH_N  AN  V3V3 BAV99
+XDL_N  0   AN   BAV99
+
+* ---- INA333 (G = 1 + 100k/RG = 2) --------------------------------------------
+XINA  AP AN V3V3 0 INAOUT VREFF RG1 RG2 INA333
+RG1   RG1 RG2 100k
+
+* ---- VREF = 1.65 V: partitore 1M/1M + buffer OPA333 + R_iso + C_VREF -------------
+* (il macromodello OPA333 oscilla a ~6 kHz con 100 nF diretto in uscita: serve R_iso)
+RV1   V3V3 VREFD 1meg
+RV2   VREFD 0   1meg
+XOP   VREFD VREF V3V3 0 VREF OPAx333
+RISO  VREF VREFF 1k
+CVREF VREFF 0 100n
+
+* ---- filtro anti-alias d'uscita + carico ADC ----------------------------------
+RFILT INAOUT AFEOUT 1k
+CFILT AFEOUT 0 22n
+RADC  AFEOUT 0 1meg
+
+* ---- analisi --------------------------------------------------------------------
+.OPTIONS ITL4=200 METHOD=GEAR ABSTOL=1e-9 VNTOL=1e-4 RELTOL=1e-3
+.TRAN 1u 22m 0 1u UIC
+.PRINT TRAN V([PZP]) V([PZN]) V([AP]) V([AN]) V([INAOUT]) V([AFEOUT]) V([VREFF])
+.END

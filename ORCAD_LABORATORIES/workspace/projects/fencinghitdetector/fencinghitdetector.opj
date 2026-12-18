@@ -1,0 +1,56 @@
+(ExpressProject "FencingHitDetector"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/17/26]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "C:\ORCAD_LABORATORIES\workspace\libraries\symbols\FENCING_LIB.OLB"
+        (DisplayName
+           "C:\ORCAD_LABORATORIES\workspace\libraries\symbols\FENCING_LIB.OLB")
+        (Type "Schematic Library")))
+    (Allegro Netlist Directory "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\fencinghitdetector.DSN"
+      (Type "Schematic Design")
+      (DisplayName ".\fencinghitdetector.DSN"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\FENCINGHITDETECTOR_OUTPUT\BOM.SCH.CSV"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (MPSSessionName "User")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "C:\Cadence\ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector\fencinghitdetector.DSN")
+      (Path "Design Resources"
+         "C:\Cadence\ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector\fencinghitdetector.DSN"
+         "SCHEMATIC1")
+      (Path "Design Resources" "Library")
+      (Path "Design Resources" "Library"
+         "C:\ORCAD_LABORATORIES\workspace\libraries\symbols\FENCING_LIB.OLB")
+      (Path "Outputs")
+      (Select "Design Resources" "Library"
+         "C:\ORCAD_LABORATORIES\workspace\libraries\symbols\FENCING_LIB.OLB"
+         "CC2640R2FRHBT"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 277 0 571"))
+      (Tab 0))))

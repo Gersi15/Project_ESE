@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.lck
+*.DSNlck
+*.DBK
+*.OLBlck
+*.OBK
+Thumbs.db
+desktop.ini
+*.out

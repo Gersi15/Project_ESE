@@ -1,0 +1,120 @@
+Design: C:/Cadence/ESE/ORCAD_LABORATORIES/workspace/projects/fencinghitdetector_scripted_v3/FENCINGHITDETECTOR.DSN
+
+=== page 01_POWER  size A4 (11.69 x 8.27 in)
+    title block: (7.79,6.87)-(11.49,8.07) in, 0.20 in from right / 0.20 in from bottom edge
+      Title='Electronic Fencing Hit Detector - 01_POWER' Doc='ESE-36' Rev='1.0' page 1 of 4
+    U101   MAX1555EZK+T.Normal      val=MAX1555EZK+T               fp=max1555_tsot5            func=U1             mpn=MAX1555EZK+T  @(3.2,0.8)
+    Q102   2N7002.Normal            val=2N7002                     fp=smsot23123               func=Q2             mpn=2N7002  @(7.5,2.3)
+    R101   R.Normal                 val=1M 1%                      fp=smd0603                  func=R_BAT1         mpn=  @(7.4,3.5)
+    J102   SM02B-SRSS-TBLFSN.Normal val=SM02B-SRSS-TB(LF)(SN)      fp=SM02B-SRSS-TBLFSN        func=J2             mpn=SM02B-SRSS-TB(LF)(SN)  @(3.2,2.6)
+    R102   R.Normal                 val=1M 1%                      fp=smd0603                  func=R_BAT2         mpn=  @(7.4,4.8)
+    U102   TPS7A0233DBVR.Normal     val=TPS7A0233DBVR              fp=sot23-5_dbv              func=U2             mpn=TPS7A0233DBVR  @(5.4,0.8)
+    R103   R.Normal                 val=1k                         fp=smd0603                  func=R_BAT_G        mpn=  @(8.3,0.9)
+    C102   CAP NP.Normal            val=1uF                        fp=smd0603                  func=C_LDO_IN       mpn=  @(5.2,2.5)
+    J101   105164-0001.Normal       val=105164-0001                fp=molex_1051640001         func=J1             mpn=105164-0001  @(0.8,0.8)
+    R104   R.Normal                 val=100k                       fp=smd0603                  func=R_BAT_PD       mpn=  @(8.3,2.2)
+    C103   CAP NP.Normal            val=1uF                        fp=smd0603                  func=C_LDO_OUT      mpn=  @(5.2,3.6)
+    TP101  TP.Normal                val=TP_VBAT                    fp=tp_1mm                   func=TP_VBAT        mpn=  @(9.5,0.8)
+    C101   CAP NP.Normal            val=10uF X5R                   fp=smd0603                  func=C_BULK_VBAT    mpn=  @(5.2,4.7)
+    TP102  TP.Normal                val=TP_3V3                     fp=tp_1mm                   func=TP_3V3         mpn=  @(9.5,1.8)
+    TP103  TP.Normal                val=TP_3V3_ANA                 fp=tp_1mm                   func=TP_3V3_ANA     mpn=  @(9.5,2.8)
+    C104   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_DEC_3V3      mpn=  @(5.2,5.8)
+    D101   USBLC6-2SC6.Normal       val=USBLC6-2SC6                fp=SOT95P280X145-6N         func=D1             mpn=USBLC6-2SC6  @(0.8,2.9)
+    TP104  TP.Normal                val=TP_USB_VBUS                fp=tp_1mm                   func=TP_USB_VBUS    mpn=  @(9.5,3.8)
+    FL101  BLM18HE152SN1D.Normal    val=BLM18HE152SN1D             fp=BEADC1608X95N            func=FB1            mpn=BLM18HE152SN1D  @(5.3,6.8)
+    TP105  TP.Normal                val=TP_CHG_STAT                fp=tp_1mm                   func=TP_CHG_STAT    mpn=  @(9.5,4.8)
+    C105   CAP NP.Normal            val=1uF X5R                    fp=smd0603                  func=C_USB          mpn=  @(0.6,5.0)
+    Q101   BSS84.Normal             val=BSS84                      fp=smsot23123               func=Q1             mpn=BSS84  @(7.5,0.9)
+    TP106  TP.Normal                val=TP_GND                     fp=tp_1mm                   func=TP_GND         mpn=  @(9.5,5.8)
+    parts: 23   off-page connectors: BATT_EN BATT_SENSE CHG_STAT
+
+=== page 02_PIEZO_AFE  size A3 (16.54 x 11.69 in)
+    title block: (12.64,10.29)-(16.34,11.49) in, 0.20 in from right / 0.20 in from bottom edge
+      Title='Electronic Fencing Hit Detector - 02_PIEZO_AFE' Doc='ESE-36' Rev='1.0' page 2 of 4
+    C203   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_VREF         mpn=  @(5.9,7.5)
+    U201   INA333AIDRGR.Normal      val=INA333AIDRGR               fp=ina333_wson8             func=U3             mpn=INA333AIDRGR  @(3.9,0.8)
+    J201   SM02B-SRSS-TBLFSN.Normal val=SM02B-SRSS-TB(LF)(SN)      fp=SM02B-SRSS-TBLFSN        func=J3             mpn=SM02B-SRSS-TB(LF)(SN)  @(0.8,0.8)
+    R209   R.Normal                 val=1k                         fp=smd0603                  func=R_FILT         mpn=  @(8.1,0.9)
+    R201   R.Normal                 val=10k 1%                     fp=smd0603                  func=R_PZ1          mpn=  @(0.6,2.0)
+    C204   CAP NP.Normal            val=22nF X7R                   fp=smd0603                  func=C_FILT         mpn=  @(8.1,2.2)
+    R205   R.Normal                 val=100k 1%                    fp=smd0603                  func=RG             mpn=  @(3.7,3.3)
+    R202   R.Normal                 val=10k 1%                     fp=smd0603                  func=R_PZ2          mpn=  @(0.6,3.3)
+    TP201  TP.Normal                val=TP_PIEZO_P                 fp=tp_1mm                   func=TP_PIEZO_P     mpn=  @(9.5,0.8)
+    C205   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_DEC_U3       mpn=  @(3.7,4.6)
+    D201   BAV99.Normal             val=BAV99                      fp=smsot23123               func=D2             mpn=BAV99LT1G  @(0.8,4.5)
+    TP202  TP.Normal                val=TP_PIEZO_N                 fp=tp_1mm                   func=TP_PIEZO_N     mpn=  @(9.5,1.8)
+    R206   R.Normal                 val=1M 1%                      fp=smd0603                  func=R_VREF1        mpn=  @(5.9,0.9)
+    TP203  TP.Normal                val=TP_CLAMP_P                 fp=tp_1mm                   func=TP_CLAMP_P     mpn=  @(9.5,2.8)
+    D202   BAV99.Normal             val=BAV99                      fp=smsot23123               func=D3             mpn=BAV99LT1G  @(0.8,5.7)
+    TP204  TP.Normal                val=TP_CLAMP_N                 fp=tp_1mm                   func=TP_CLAMP_N     mpn=  @(9.5,3.8)
+    R207   R.Normal                 val=1M 1%                      fp=smd0603                  func=R_VREF2        mpn=  @(5.9,2.2)
+    R203   R.Normal                 val=100k 1%                    fp=smd0603                  func=R_BIAS1        mpn=  @(2.5,0.9)
+    TP205  TP.Normal                val=TP_AFE_P                   fp=tp_1mm                   func=TP_AFE_P       mpn=  @(9.5,4.8)
+    U202   OPA333AIDBVR.Normal      val=OPA333AIDBVR               fp=sot23-5_dbv              func=U4             mpn=OPA333AIDBVR  @(6.1,3.4)
+    TP206  TP.Normal                val=TP_AFE_N                   fp=tp_1mm                   func=TP_AFE_N       mpn=  @(9.5,5.8)
+    R204   R.Normal                 val=100k 1%                    fp=smd0603                  func=R_BIAS2        mpn=  @(2.5,2.2)
+    TP207  TP.Normal                val=TP_INA_OUT                 fp=tp_1mm                   func=TP_INA_OUT     mpn=  @(9.5,6.8)
+    C206   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_DEC_U4       mpn=  @(5.9,5.1)
+    C201   CAP NP.Normal            val=100pF C0G                  fp=smd0603                  func=C_IN_CM1       mpn=  @(2.5,3.5)
+    TP208  TP.Normal                val=TP_VREF_1V65               fp=tp_1mm                   func=TP_VREF_1V65   mpn=  @(9.5,7.8)
+    R208   R.Normal                 val=1k 1%                      fp=smd0603                  func=R_ISO          mpn=  @(5.9,6.2)
+    C202   CAP NP.Normal            val=100pF C0G                  fp=smd0603                  func=C_IN_CM2       mpn=  @(2.5,4.6)
+    parts: 28   off-page connectors: INA_OUT
+
+=== page 03_MCU_BLE  size A3 (16.54 x 11.69 in)
+    title block: (12.64,10.29)-(16.34,11.49) in, 0.20 in from right / 0.20 in from bottom edge
+      Title='Electronic Fencing Hit Detector - 03_MCU_BLE' Doc='ESE-36' Rev='1.0' page 3 of 4
+    C309   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_VDDS_DCDC    mpn=  @(0.6,8.4)
+    TP303  TP.Normal                val=TP_GND                     fp=tp_1mm                   func=TP_GND         mpn=  @(10.6,2.8)
+    L303   INDUCTOR.Normal          val=15nH                       fp=smd0603                  func=L_RF2          mpn=  @(6.9,2.3)
+    C310   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_VDDR         mpn=  @(0.6,9.5)
+    C303   CAP NP.Normal            val=1.2pF C0G                  fp=smd0603                  func=C_RF1          mpn=  @(6.9,3.7)
+    C311   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_VDDR_RF      mpn=  @(0.6,10.6)
+    C304   CAP NP.Normal            val=12pF C0G                   fp=smd0603                  func=C_RF2          mpn=  @(6.9,4.8)
+    C312   CAP NP.Normal            val=10uF                       fp=smd0603                  func=C_BULK_MCU     mpn=  @(3.1,0.9)
+    A301   ANT.Normal               val=PCB antenna AN043          fp=ant_an043                func=A1             mpn=  @(7.1,5.8)
+    L301   LQM18DN100M70B.Normal    val=LQM18DN100M70B 10uH        fp=INDC1608X95N             func=L_DCDC         mpn=LQM18DN100M70B  @(3.3,1.9)
+    J301   FTSH-105-01-L-D-K.Normal val=FTSH-105-01-L-D-K          fp=SAMTEC_FTSH-105-01-L-D-K func=CON1           mpn=FTSH-105-01-L-D-K  @(8.8,0.8)
+    Y301   TSX-3225_250000MF18X-G0.Normal val=TSX-3225 24.0000MF15X-AC3  fp=XTAL_TSX-3225_250000MF18X-G0 func=Y1             mpn=TSX-3225 24.0000MF15X-AC3  @(5.0,0.8)
+    Y302   SC20S-7PF20PPM.Normal    val=SC20S-7PF20PPM 32.768kHz   fp=xtal_2012                func=Y2             mpn=SC20S-7PF20PPM  @(5.0,2.2)
+    R301   R.Normal                 val=100k                       fp=smd0603                  func=R_NRST         mpn=  @(8.6,2.3)
+    C306   CAP NP.Normal            val=1uF                        fp=smd0603                  func=C_DCOUPL       mpn=  @(0.6,5.1)
+    C301   CAP NP.Normal            val=10pF C0G                   fp=smd0603                  func=C_X32_1        mpn=  @(4.9,3.3)
+    C305   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_NRST         mpn=  @(8.6,3.6)
+    C307   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_VDDS         mpn=  @(0.6,6.2)
+    C302   CAP NP.Normal            val=10pF C0G                   fp=smd0603                  func=C_X32_2        mpn=  @(4.9,4.4)
+    TP301  TP.Normal                val=TP_3V3_MCU                 fp=tp_1mm                   func=TP_3V3_MCU     mpn=  @(10.6,0.8)
+    C308   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_VDDS2        mpn=  @(0.6,7.3)
+    L302   INDUCTOR.Normal          val=2nH                        fp=smd0603                  func=L_RF1          mpn=  @(6.9,0.9)
+    TP302  TP.Normal                val=TP_RESET                   fp=tp_1mm                   func=TP_RESET       mpn=  @(10.6,1.8)
+    U301   CC2640R2FRHBT.Normal     val=CC2640R2FRHBT              fp=cc2640_rhb32             func=U5             mpn=CC2640R2FRHBT  @(0.8,0.8)
+    parts: 24   off-page connectors: BATT_EN BATT_SENSE BTN_USER BUZ_DRV CHG_STAT INA_OUT LED_DRV
+
+=== page 04_UI_DRIVERS  size A4 (11.69 x 8.27 in)
+    title block: (7.79,6.87)-(11.49,8.07) in, 0.20 in from right / 0.20 in from bottom edge
+      Title='Electronic Fencing Hit Detector - 04_UI_DRIVERS' Doc='ESE-36' Rev='1.0' page 4 of 4
+    R404   R.Normal                 val=1k                         fp=smd0603                  func=R_G4           mpn=  @(2.1,4.5)
+    R405   R.Normal                 val=100k                       fp=smd0603                  func=R_PD4          mpn=  @(2.1,5.8)
+    D401   LED.Normal               val=150060GS75000              fp=led0603                  func=LED1           mpn=150060GS75000  @(0.6,0.8)
+    S401   EVQ-P7C01P.Normal        val=EVQ-P7C01P                 fp=evq_p7c01p               func=SW1            mpn=EVQ-P7C01P  @(4.0,0.8)
+    R401   R.Normal                 val=100R                       fp=smd0603                  func=R_LED          mpn=  @(0.6,2.0)
+    R406   R.Normal                 val=10k                        fp=smd0603                  func=R_SW           mpn=  @(3.9,2.0)
+    Q401   2N7002.Normal            val=2N7002                     fp=smsot23123               func=Q3             mpn=2N7002  @(0.7,3.3)
+    C401   CAP NP.Normal            val=100nF                      fp=smd0603                  func=C_SW           mpn=  @(3.9,3.3)
+    R402   R.Normal                 val=1k                         fp=smd0603                  func=R_G3           mpn=  @(0.6,4.5)
+    R407   R.Normal                 val=100R                       fp=smd0603                  func=R_SW_SER       mpn=  @(3.9,4.4)
+    R403   R.Normal                 val=100k                       fp=smd0603                  func=R_PD3          mpn=  @(0.6,5.8)
+    TP401  TP.Normal                val=TP_LED_DRV                 fp=tp_1mm                   func=TP_LED_DRV     mpn=  @(5.5,0.8)
+    LS401  CEM-120342.Normal        val=CEM-1203(42)               fp=CUI_CEM-120342           func=BUZ1           mpn=CEM-1203(42)  @(2.1,0.9)
+    TP402  TP.Normal                val=TP_BUZ_DRV                 fp=tp_1mm                   func=TP_BUZ_DRV     mpn=  @(5.5,1.8)
+    D402   BAT54.Normal             val=BAT54                      fp=smsot23123               func=D_FLY          mpn=BAT54  @(2.3,2.0)
+    TP403  TP.Normal                val=TP_BTN_USER                fp=tp_1mm                   func=TP_BTN_USER    mpn=  @(5.5,2.8)
+    Q402   2N7002.Normal            val=2N7002                     fp=smsot23123               func=Q4             mpn=2N7002  @(2.2,3.3)
+    parts: 17   off-page connectors: BTN_USER BUZ_DRV LED_DRV
+
+TOTAL parts: 92
+Parts overlapping a title block: none
+Off-page connectors overlapping a part or title block: none
+Parts/connectors outside the page border: none
+All parts have PCB Footprint, Value and FUNCTION.
+Design cache (77): 105164-0001 105164-0001 105164-0001.Normal 2N7002 2N7002 2N7002.Normal ANT ANT.Normal ANT_AN043 BAT54 BAT54.Normal BAT54_SOT23 BAV99 BAV99.Normal BAV99_SOT23 BLM18HE152SN1D BLM18HE152SN1D BLM18HE152SN1D.Normal BSS84 BSS84 BSS84.Normal {CAP NP} {CAP NP} {CAP NP.Normal} CC2640R2FRHBT CC2640R2FRHBT CC2640R2FRHBT.Normal CEM-120342 CEM-120342 CEM-120342.Normal EVQ-P7C01P EVQ-P7C01P EVQ-P7C01P.Normal FTSH-105-01-L-D-K FTSH-105-01-L-D-K FTSH-105-01-L-D-K.Normal INA333AIDRGR INA333AIDRGR INA333AIDRGR.Normal INDUCTOR INDUCTOR INDUCTOR.Normal LED LED LED.Normal LQM18DN100M70B LQM18DN100M70B LQM18DN100M70B.Normal MAX1555EZK+T MAX1555EZK+T MAX1555EZK+T.Normal OFFPAGELEFT-R OPA333AIDBVR OPA333AIDBVR OPA333AIDBVR.Normal R R R.Normal SC20S-7PF20PPM SC20S-7PF20PPM.Normal SM02B-SRSS-TBLFSN SM02B-SRSS-TBLFSN SM02B-SRSS-TBLFSN.Normal SOT23-5_DBV TP TP.Normal TPS7A0233DBVR TPS7A0233DBVR.Normal TP_1MM TSX-3225_250000MF18X-G0 TSX-3225_250000MF18X-G0 TSX-3225_250000MF18X-G0.Normal TitleBlock3 USBLC6-2SC6 USBLC6-2SC6 USBLC6-2SC6.Normal XTAL-2012
