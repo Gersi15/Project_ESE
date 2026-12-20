@@ -1,6 +1,6 @@
 (ExpressProject "FencingHitDetector"
   (ProjectVersion "19981106")
-  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/20/26]")
+  (SoftwareVersion "26.1 P001 (4490145)  [10/1/2026]-[12/21/26]")
   (ProjectType "Analog or A/D Mixed Mode")
   (Folder "Design Resources"
     (Folder "Library"
@@ -35,10 +35,10 @@
   (Folder "Logs")
   (MPSSessionName "User")
   (PartMRUSelector
-    (GND
+    (VCC
       (LibraryName "C:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
       (DeviceIndex "0"))
-    (VCC
+    (GND
       (LibraryName "C:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
       (DeviceIndex "0"))
     (VCC_BAR
@@ -61,25 +61,14 @@
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 277 0 695"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 309 0 695"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1213 24 713")
-        (Scroll "-125 -1")
-        (Zoom "56")
-        (Occurrence "/"))
-      (Path
-         "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "03_MCU_BLE"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 5 24 5 1213 24 713")
-        (Scroll "-3 22")
-        (Zoom "100")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1181 24 713")
+        (Scroll "-122 -10")
+        (Zoom "77")
         (Occurrence "/"))
       (Path
          "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
@@ -88,22 +77,11 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1213 24 713")
-        (Scroll "0 240")
-        (Zoom "100")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1181 24 713")
+        (Scroll "-117 -7")
+        (Zoom "55")
         (Occurrence "/"))
       (Path
          "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
       (Schematic "SCHEMATIC1")
-      (Page "02_PIEZO_AFE"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1213 24 713")
-        (Scroll "-3 0")
-        (Zoom "100")
-        (Occurrence "/"))
-      (Path
-         "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "04_UI_DRIVERS"))))
+      (Page "03_MCU_BLE"))))
