@@ -18,70 +18,10 @@
       (DisplayName ".\FENCINGHITDETECTOR.DSN"))
     (BuildFileAddedOrDeleted "x")
     (CompileFileAddedOrDeleted "x")
-    (Display_Online_DRC_Results "FALSE")
-    (DRC_Scope "0")
-    (DRC_Action "0")
-    (DRC_Create_Warnings "TRUE")
-    (DRC_View_Output "TRUE")
-    (DRC_View_Output_Type "2")
-    (DRC_Preserved_Waived "FALSE")
-    (RUN_Online_Rules "TRUE")
-    (DRC_Run_Electrical_Rules "TRUE")
-    (DRC_Check_Single_Node_Nets "TRUE")
-    (DRC_Check_No_Driving_Source "TRUE")
-    (DRC_Check_Duplicate_NetNames "TRUE")
-    (DRC_Check_Off-Page_Connectors "FALSE")
-    (DRC_Check_Ports "FALSE")
-    (DRC_Check_Unconnected_Nets "TRUE")
-    (DRC_Check_Floating_Pins "TRUE")
-    (DRC_SDT_Compatibility "FALSE")
-    (DRC_Check_Single_Node_Nets_Online "FALSE")
-    (DRC_Check_No_Driving_Source_Online "FALSE")
-    (DRC_Check_Duplicate_NetNames_Online "FALSE")
-    (DRC_Check_Off-Page_Connectors_Online "FALSE")
-    (DRC_Check_Ports_Online "FALSE")
-    (DRC_Check_Unconnected_Nets_Online "FALSE")
-    (DRC_Check_Floating_Pins_Online "FALSE")
-    (DRC_Run_Electrical_Reports "TRUE")
-    (DRC_Report_Netnames "FALSE")
-    (DRC_Report_Off-grid_Objects "FALSE")
-    (DRC_Report_Ports_and_Off-page_Connectors "FALSE")
-    (DRC_Check_for_Misleading_TAP "FALSE")
-    (DRC_Run_Physical_Rules "TRUE")
-    (DRC_Check_Physical_Power_Pins_Visibility "TRUE")
-    (DRC_Check_PCB_Footprint_Property "TRUE")
-    (DRC_Check_Normal_Convert_View_Sync "TRUE")
-    (DRC_Check_Incorrect_PinGroup_Assignment "TRUE")
-    (DRC_Check_High_Speed_Props_Syntax "TRUE")
-    (DRC_Check_Missing_Pin_Numbers "TRUE")
-    (DRC_Check_Device_With_No_Pins "TRUE")
-    (DRC_Check_Power_Ground_Short "TRUE")
-    (DRC_Check_Name_Prop_For_HierBlocks "TRUE")
-    (DRC_Check_Physical_Power_Pins_Visibility_Online "FALSE")
-    (DRC_Check_PCB_Footprint_Property_Online "FALSE")
-    (DRC_Check_Normal_Convert_View_Sync_Online "FALSE")
-    (DRC_Check_Incorrect_PinGroup_Assignment_Online "FALSE")
-    (DRC_Check_Missing_Pin_Numbers_Online "FALSE")
-    (DRC_Check_Device_With_No_Pins_Online "FALSE")
-    (DRC_Check_Power_Ground_Short_Online "FALSE")
-    (DRC_Check_Name_Prop_For_HierBlocks_Online "FALSE")
-    (DRC_Run_Physical_Reports "TRUE")
-    (DRC_Visible_Power_pins "FALSE")
-    (DRC_Report_Unused_Part_Packages "TRUE")
-    (DRC_Type_Mismatch "TRUE")
-    (DRC_Identical_References "TRUE")
-    (DRC_Run_Simulation_Rules "TRUE")
-    (DRC_Check_Pspice_Model_Lib_Path_Online "TRUE")
-    (DRC_Run_Custom_Rules "FALSE")
-    (DRC_Report_File
-       "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DRC"))
+    (Display_Online_DRC_Results "FALSE"))
   (Folder "Layout")
   (Folder "Outputs"
     (File ".\FENCINGHITDETECTOR_OUTPUT\BOM.SCH.CSV"
-      (Type "Report")
-      (DisplayName ".\FENCINGHITDETECTOR_OUTPUT\BOM.SCH.CSV"))
-    (Sort User)
-    (File ".\fencinghitdetector.drc"
       (Type "Report")))
   (Folder "PSpice Resources"
     (Folder "Simulation Profiles")
@@ -93,11 +33,8 @@
       (Sort User)))
   (DefaultLibraryBrowseDirectory "library\PSpice")
   (Folder "Logs")
-  (MPSSessionName "User")
+  (MPSSessionName "gersi")
   (PartMRUSelector
-    (PORTBOTH-L
-      (LibraryName "C:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
-      (DeviceIndex "0"))
     (VCC
       (LibraryName "C:\CADENCE\ORCADX_26.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
       (DeviceIndex "0"))
@@ -111,62 +48,51 @@
     (FileView
       (Path "Design Resources")
       (Path "Design Resources"
-         "C:\Cadence\GITGERSI\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v4\FENCINGHITDETECTOR.DSN")
+         "C:\Cadence\GITGERSI\Project_ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v4\FENCINGHITDETECTOR.DSN")
       (Path "Design Resources"
-         "C:\Cadence\GITGERSI\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v4\FENCINGHITDETECTOR.DSN"
+         "C:\Cadence\GITGERSI\Project_ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v4\FENCINGHITDETECTOR.DSN"
          "SCHEMATIC1")
       (Path "Design Resources" "Library")
       (Path "Outputs")
       (Select "Design Resources"
-         "C:\Cadence\GITGERSI\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v4\FENCINGHITDETECTOR.DSN"
-         "SCHEMATIC1" "04_UI_DRIVERS"))
+         "C:\Cadence\GITGERSI\Project_ESE\ORCAD_LABORATORIES\workspace\projects\fencinghitdetector_scripted_v4\FENCINGHITDETECTOR.DSN"
+         "SCHEMATIC1" "03_MCU_BLE"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 275 0 527"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 635"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1215 24 545")
-        (Scroll "-4 0")
+        (Placement "44 0 1 -1 -1 5 24 5 1290 24 653")
+        (Scroll "-217 -9")
+        (Zoom "70")
+        (Occurrence "/"))
+      (Path
+         "C:\CADENCE\GITGERSI\PROJECT_ESE\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "04_UI_DRIVERS"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1290 24 653")
+        (Scroll "144 30")
         (Zoom "100")
         (Occurrence "/"))
       (Path
-         "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "01_POWER"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1215 24 545")
-        (Scroll "-134 0")
-        (Zoom "55")
-        (Occurrence "/"))
-      (Path
-         "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "02_PIEZO_AFE"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1215 24 545")
-        (Scroll "-134 0")
-        (Zoom "55")
-        (Occurrence "/"))
-      (Path
-         "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
+         "C:\CADENCE\GITGERSI\PROJECT_ESE\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
       (Schematic "SCHEMATIC1")
       (Page "03_MCU_BLE"))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1215 24 545")
-        (Scroll "-256 -9")
-        (Zoom "57")
+        (Placement "44 2 3 -1 -1 5 24 5 1290 24 653")
+        (Scroll "-42 0")
+        (Zoom "100")
         (Occurrence "/"))
       (Path
-         "C:\CADENCE\GITGERSI\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
+         "C:\CADENCE\GITGERSI\PROJECT_ESE\ORCAD_LABORATORIES\WORKSPACE\PROJECTS\FENCINGHITDETECTOR_SCRIPTED_V4\FENCINGHITDETECTOR.DSN")
       (Schematic "SCHEMATIC1")
-      (Page "04_UI_DRIVERS"))))
+      (Page "01_POWER"))))
