@@ -1,0 +1,107 @@
+Date and Time : 12/29/26 13:23:05
+
+--------------------------------------------------
+Checking Schematic: SCHEMATIC1
+--------------------------------------------------
+Checking Electrical Rules 
+WARNING(ORCAP-1829): Possible pin type conflict GND  Power Connected to Bidirectional
+                    SCHEMATIC1, 02_PIEZO_AFE  (3.30, 2.70) 
+WARNING(ORCAP-1829): Possible pin type conflict U201,V-  Power Connected to Bidirectional
+                    SCHEMATIC1, 02_PIEZO_AFE  (7.90, 1.00) 
+WARNING(ORCAP-1829): Possible pin type conflict U202,V-  Power Connected to Bidirectional
+                    SCHEMATIC1, 02_PIEZO_AFE  (4.20, 4.80) 
+WARNING(ORCAP-1829): Possible pin type conflict Y301,GND  Power Connected to Bidirectional
+                    SCHEMATIC1, 03_MCU_BLE  (3.30, 8.60) 
+WARNING(ORCAP-1829): Possible pin type conflict Y301,GND  Power Connected to Bidirectional
+                    SCHEMATIC1, 03_MCU_BLE  (2.50, 8.60) 
+WARNING(ORCAP-1829): Possible pin type conflict U301,VSS  Power Connected to Bidirectional
+                    SCHEMATIC1, 03_MCU_BLE  (3.70, 6.60) 
+WARNING(ORCAP-1829): Possible pin type conflict D101,GND  Power Connected to Bidirectional
+                    SCHEMATIC1, 01_POWER  (1.40, 6.70) 
+WARNING(ORCAP-1829): Possible pin type conflict U101,GND  Power Connected to Bidirectional
+                    SCHEMATIC1, 01_POWER  (2.50, 1.10) 
+WARNING(ORCAP-1829): Possible pin type conflict U101,DC  Bidirectional Connected to Power
+                    SCHEMATIC1, 01_POWER  (3.90, 1.40) 
+WARNING(ORCAP-1829): Possible pin type conflict J102,2  Bidirectional Connected to Power
+                    SCHEMATIC1, 01_POWER  (4.90, 0.90) 
+WARNING(ORCAP-1829): Possible pin type conflict U102,GND  Power Connected to Bidirectional
+                    SCHEMATIC1, 01_POWER  (1.90, 3.00) 
+WARNING(ORCAP-1829): Possible pin type conflict VBAT  Power Connected to Bidirectional
+                    SCHEMATIC1, 01_POWER  (10.20, 2.30) 
+WARNING(ORCAP-1829): Possible pin type conflict U101,BAT  Power Connected to Bidirectional
+                    SCHEMATIC1, 01_POWER  (3.90, 0.80) 
+WARNING(ORCAP-1829): Possible pin type conflict J102,1  Bidirectional Connected to Power
+                    SCHEMATIC1, 01_POWER  (4.90, 0.80) 
+WARNING(ORCAP-1829): Possible pin type conflict U102,IN  Power Connected to Bidirectional
+                    SCHEMATIC1, 01_POWER  (1.90, 2.40) 
+
+Checking For Single Node Nets
+WARNING(ORCAP-1600): Net has fewer than two connections BTN_USER 
+                    SCHEMATIC1, 03_MCU_BLE  (3.70, 5.50) 
+WARNING(ORCAP-1600): Net has fewer than two connections BUZ_DRV 
+                    SCHEMATIC1, 03_MCU_BLE  (3.70, 5.40) 
+WARNING(ORCAP-1600): Net has fewer than two connections LED_DRV 
+                    SCHEMATIC1, 03_MCU_BLE  (3.70, 5.30) 
+
+Checking For Unconnected Bus Nets
+
+Checking Physical Rules 
+
+
+Checking Pins and Pin Connections
+
+--------------------------------------------------
+Checking Schematic: SCHEMATIC1
+--------------------------------------------------
+
+INFO(ORCAP-2242): Checking Incorrect Pin Group Assignment
+
+Report for Invalid References
+
+Report for Duplicate References
+
+--------------------------------------------------
+Checking Entire Design: FENCINGHITDETECTOR 
+--------------------------------------------------
+
+Checking Power Pin Visibility  
+
+Checking Normal Convert View Sync  
+INFO(ORCAP-36105): Checking Missing Pin Numbers  
+
+Checking Device with Zero pins  
+INFO(ORCAP-36101): Checking Missing PCB Footprint Property  
+
+Checking Name Property for Hierarchical Instances  
+
+INFO(ORCAP-2211): Check High Speed Properties Syntax
+
+INFO(ORCAP-2212): Check Power Ground Mismatch
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U101,BAT  BAT  VBAT
+                    SCHEMATIC1, 01_POWER  (3.90, 0.80) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U102,IN  IN  VBAT
+                    SCHEMATIC1, 01_POWER  (1.90, 2.40) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U201,V+  V+  3V3_ANA
+                    SCHEMATIC1, 02_PIEZO_AFE  (7.90, 2.00) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U202,V+  V+  3V3_ANA
+                    SCHEMATIC1, 02_PIEZO_AFE  (4.20, 4.20) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U201,V-  V-  GND
+                    SCHEMATIC1, 02_PIEZO_AFE  (7.90, 1.00) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U202,V-  V-  GND
+                    SCHEMATIC1, 02_PIEZO_AFE  (4.20, 4.80) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U301,VSS  VSS  GND
+                    SCHEMATIC1, 03_MCU_BLE  (3.70, 6.60) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U101,USB  USB  VBUS
+                    SCHEMATIC1, 01_POWER  (2.50, 0.70) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U301,VDDS  VDDS  3V3
+                    SCHEMATIC1, 03_MCU_BLE  (5.70, 4.40) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U301,VDDS2  VDDS2  3V3
+                    SCHEMATIC1, 03_MCU_BLE  (5.70, 4.50) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U301,VDDS_DCDC  VDDS_DCDC  3V3
+                    SCHEMATIC1, 03_MCU_BLE  (5.70, 4.60) 
+WARNING(ORCAP-1589): Net has two or more aliases that might lead to a short. Ensure nets are not shorted together or nets do not have two or more aliases. This message is displayed because 'Report all net names' is set in Design Rules Check dialog. U102,OUT  OUT  3V3
+                    SCHEMATIC1, 01_POWER  (3.30, 2.90) 
+
+Reporting Unused Refdes in multiple part packages
+Part	                       Quantity	                       Reference
+-----------------------------------------------------------------------------------------

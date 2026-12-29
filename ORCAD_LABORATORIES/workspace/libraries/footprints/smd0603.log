@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : smd0603.dra                                   )
+(    Software Version : 26.1P001                                      )
+(    Date/Time        : Tue Dec 29 15:38:39 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Cadence/GITGERSI/ORCAD_LABORATORIES/workspace/libraries/footprints
+    Name      = smd0603.psm
+    User      = User
+    Machine   = WINDOWS-MPOJ8Q6
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+
