@@ -1,0 +1,71 @@
+\t (00:00:00) padstack_editor 26.1 P001 (4490145) [10/1/2026] Windows SPB 64-bit Edition
+\t (00:00:00)     Journal start - Wed Dec 30 12:36:45 2026
+\t (00:00:00)         Host=WINDOWS-MPOJ8Q6 User=User Pid=20288 CPUs=4
+\t (00:00:00) CmdLine= padstack_editor -mpssession User -symbol
+\t (00:00:00) 
+\d (00:01:35) QtSignal GuidedTabsParent PadstackTypes currentRowChanged 1
+\d (00:01:35) QtSignal GuidedTabsParent PadstackTypes itemSelectionChanged "SMD Pin"
+\d (00:01:35) QtSignal GuidedTabsParent PadstackTypes itemClicked "SMD Pin"
+\d (00:01:47) QtSignal GuidedTabsParent NewPads currentRowChanged 3
+\d (00:01:47) QtSignal GuidedTabsParent NewPads itemSelectionChanged Rectangle
+\d (00:01:47) QtSignal GuidedTabsParent NewPads itemClicked Rectangle
+\d (00:01:50) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\d (00:01:51) QtSignal GuidedDesignLayersTab LayersTable cellClicked 0 "Regular Pad" 0 2
+\d (00:02:24) QtSignal GuidedDesignLayersTab PadWidth editingFinished "1.2"
+\d (00:02:24) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:02:26) QtSignal GuidedDesignLayersTab PadHeight editingFinished "0.5"
+\d (00:02:26) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:02:34) QtSignal MainWindow Units CurrentIndexChanged Millimeter
+\d (00:02:36) QtFillin Yes
+\w (00:02:36) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\d (00:02:40) QtSignal GuidedDesignLayersTab PadWidth editingFinished "1.2000"
+\d (00:02:40) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:02:42) QtSignal GuidedDesignLayersTab PadHeight editingFinished "0.5000"
+\d (00:02:42) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:02:43) QtSignal GuidedDesignLayersTab LayersTable itemSelectionChanged
+\d (00:02:46) QtSignal GuidedDesignLayersTab LayersTable itemSelectionChanged 0 "Regular Pad"
+\d (00:02:46) QtSignal GuidedDesignLayersTab LayersTable cellClicked 0 "Regular Pad" 0 2
+\d (00:02:47) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:02:49) QtSignal GuidedMaskLayersTab LayersTable cellClicked 0 "Regular Pad" 0 1
+\d (00:02:58) QtSignal GuidedMaskLayersTab PadWidth editingFinished "1.3400"
+\d (00:02:58) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:10:57) QtSignal GuidedMaskLayersTab PadWidth editingFinished "1.3000"
+\d (00:13:45) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\d (00:14:38) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:14:46) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\d (00:15:26) QtSignal GuidedDesignLayersTab PadWidth editingFinished "1.2200"
+\d (00:15:29) QtSignal GuidedDesignLayersTab PadHeight editingFinished "0.5200"
+\d (00:15:29) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:15:36) QtSignal GuidedDesignLayersTab LayersTable itemSelectionChanged
+\d (00:15:38) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:15:46) QtSignal GuidedMaskLayersTab PadWidth editingFinished "1.3200"
+\d (00:15:46) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:18:20) QtSignal GuidedMaskLayersTab PadHeight editingFinished "0.6000"
+\d (00:18:20) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:18:30) QtSignal GuidedMaskLayersTab PadHeight editingFinished "0.6200"
+\d (00:18:30) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:18:33) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\d (00:18:35) QtSignal GuidedDesignLayersTab LayersTable itemSelectionChanged 0 "Regular Pad"
+\d (00:18:35) QtSignal GuidedDesignLayersTab LayersTable cellClicked 0 "Regular Pad" 0 2
+\d (00:19:14) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:19:23) QtSignal GuidedDesignLayersTab LayersTable itemSelectionChanged
+\d (00:19:25) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:19:34) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged 2 "Regular Pad"
+\d (00:19:34) QtSignal GuidedMaskLayersTab LayersTable cellClicked 2 "Regular Pad" 2 1
+\d (00:19:39) QtSignal GuidedMaskLayersTab PadWidth editingFinished "1.2200"
+\d (00:19:39) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:19:42) QtSignal GuidedMaskLayersTab PadHeight editingFinished "0.5200"
+\d (00:19:42) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:19:44) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged 4 "Regular Pad"
+\d (00:19:44) QtSignal GuidedMaskLayersTab LayersTable cellClicked 4 "Regular Pad" 4 1
+\d (00:20:16) QtSignal GuidedMaskLayersTab PadWidth editingFinished "1.2200"
+\d (00:20:16) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:20:18) QtSignal GuidedMaskLayersTab PadHeight editingFinished "0.5200"
+\d (00:20:18) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
+\d (00:20:19) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged
+\d (00:20:24) QtSignal MainWindow New triggered
+\d (00:20:28) QtFillin Cancel
+\d (00:20:31) QtSignal MainWindow SaveAs triggered
+\d (00:20:50) QtFillin "smd_rectangle_1d22_0d52.pad"
+\d (00:21:01) QtSignal MainWindow Exit triggered
+\t (00:21:01)     Journal end - Wed Dec 30 12:57:46 2026

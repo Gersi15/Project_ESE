@@ -1,0 +1,1471 @@
+\t (00:42:58) orcadx 26.1 P001 (4490145) [10/1/2026] Windows SPB 64-bit Edition
+\t (00:42:58)     Journal start - Wed Dec 30 11:29:59 2026
+\t (00:42:58)         Host=WINDOWS-MPOJ8Q6 User=User Pid=16008 CPUs=4
+\t (00:42:58) CmdLine= C:\Cadence\OrCADX_26.1\tools\bin\unison.exe -layout -orcadx
+\t (00:42:58) 
+\d (00:42:58) Design opened: C:/Cadence/GITGERSI/ORCAD_LABORATORIES/workspace/libraries/footprints/Untitled.dra
+\i (00:42:58) QtSignal m_dockWsQtWidgetContents m_domainSelector currentChanged
+\i (00:42:58) QtSignal m_dockWsQtWidgetContents m_domainSelector currentChanged Electrical
+\w (00:42:58) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (00:42:59) trapsize 1069
+\i (00:43:00) trapsize 1024
+\i (00:43:00) QtSignal ucp_shape_create_dyn_dim UCPAddShape_Type CurrentIndexChanged 1
+\i (00:43:00) updateport VisibilityPane
+\i (00:43:00) updateport PropPane
+\i (00:43:00) updateport CVPane
+\i (00:43:00) ucpedit 
+\i (00:43:00) updateport VisibilityPane
+\i (00:43:04) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget ParameterUnitOptions CurrentIndexChanged +
+\i (00:43:04) QtSignal 0
+\w (00:43:04) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (00:43:04) trapsize 26012
+\w (00:43:05) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (00:43:05) trapsize 26012
+\t (00:43:05) Performing DRC...
+\t (00:43:05) No DRC errors detected.
+\i (00:43:05) updateport ReportsPane
+\i (00:43:05) updateport SearchPane
+\i (00:43:05) updateport PropPane
+\i (00:43:05) ucpedit 
+\i (00:43:05) updateport VisibilityPane
+\i (00:43:09) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_width_edit editingFinished +
+\i (00:43:09) QtSignal 5
+\i (00:43:09) trapsize 26012
+\i (00:43:09) trapsize 26012
+\i (00:43:09) ucpedit 
+\i (00:43:09) updateport VisibilityPane
+\i (00:43:10) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_height_edit editingFinished +
+\i (00:43:10) QtSignal 5
+\i (00:43:10) trapsize 301
+\i (00:43:10) trapsize 301
+\i (00:43:10) ucpedit 
+\i (00:43:10) updateport VisibilityPane
+\i (00:43:20) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_height_edit editingFinished +
+\i (00:43:20) QtSignal 1
+\i (00:43:20) trapsize 204
+\i (00:43:20) trapsize 204
+\i (00:43:20) ucpedit 
+\i (00:43:20) updateport VisibilityPane
+\i (00:43:30) zoom out 1 
+\i (00:43:30) setwindow pcb
+\i (00:43:30) zoom out 0.4177 -0.3313
+\i (00:43:30) trapsize 204
+\i (00:43:31) zoom out 1 
+\i (00:43:31) setwindow pcb
+\i (00:43:31) zoom out 0.4177 -0.3313
+\i (00:43:31) trapsize 204
+\i (00:43:35) zoom out 1 
+\i (00:43:35) setwindow pcb
+\i (00:43:35) zoom out -0.0713 -0.1642
+\i (00:43:35) trapsize 204
+\i (00:43:35) zoom out 1 
+\i (00:43:35) setwindow pcb
+\i (00:43:35) zoom out -0.0713 -0.1642
+\i (00:43:35) trapsize 204
+\i (00:43:35) zoom out 1 
+\i (00:43:35) setwindow pcb
+\i (00:43:35) zoom out -0.0713 -0.1642
+\i (00:43:35) trapsize 204
+\i (00:43:36) zoom out 1 
+\i (00:43:36) setwindow pcb
+\i (00:43:36) zoom out -0.0713 -0.1642
+\i (00:43:36) trapsize 204
+\i (00:43:39) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_width_edit editingFinished +
+\i (00:43:39) QtSignal 5
+\i (00:43:39) ucpedit 
+\i (00:43:39) updateport VisibilityPane
+\i (00:43:40) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_height_edit editingFinished +
+\i (00:43:40) QtSignal 5
+\i (00:43:40) trapsize 204
+\i (00:43:40) trapsize 204
+\i (00:43:40) ucpedit 
+\i (00:43:40) updateport VisibilityPane
+\i (00:43:42) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (00:43:43) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (00:43:43) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (00:43:43) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (00:43:43) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (00:43:43) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged
+\i (00:43:43) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged
+\i (00:43:44) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (00:43:44) QtSignal ".125 / .250"
+\i (00:43:46) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (00:43:47) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsWidget_Visibility CurrentIndexChanged +
+\i (00:43:47) QtSignal 0
+\i (00:43:47) updateport VisibilityPane
+\i (00:43:48) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Snapping mouseReleased
+\i (00:43:49) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (00:43:49) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (00:44:01) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton rightClicked
+\i (00:44:02) QtSignal AddPinPopUpMenu Padstack_Editor clicked
+\i (00:44:02) ucp_padstack_editor_mode 
+\i (01:06:24) QtSignal UCP_Add_Pin m_options CurrentIndexChanged 0
+\i (01:06:24) QtSignal UCP_Add_Pin m_arrayTypeOptions CurrentIndexChanged 0
+\i (01:06:24) QtSignal UCP_Add_Pin m_yOrder CurrentIndexChanged 1
+\i (01:06:24) QtSignal UCP_Add_Pin m_xOrder CurrentIndexChanged 1
+\i (01:06:24) QtSignal UCP_Add_Pin m_rotation CurrentIndexChanged 0
+\i (01:06:25) QtSignal UCP_Add_Pin m_addModeOptions CurrentIndexChanged 1
+\t (01:06:25) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\t (01:06:25) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\i (01:06:25) ucp_add_pin 
+\t (01:06:25) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\t (01:06:25) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\t (01:06:25) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\i (01:06:25) updateport ReportsPane
+\i (01:06:25) updateport SearchPane
+\i (01:06:25) updateport PropPane
+\i (01:06:29) esc 
+\i (01:06:29) updateport ReportsPane
+\i (01:06:29) updateport SearchPane
+\i (01:06:29) updateport PropPane
+\i (01:06:29) ucpedit 
+\i (01:06:29) updateport VisibilityPane
+\i (01:06:31) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (01:06:31) ucp_shape_create_dyn_dim_mode 
+\i (01:06:31) updateport VisibilityPane
+\i (01:06:31) ucpedit 
+\i (01:06:31) QtSignal UCPShapeAddViaDynDim ClassesDropDownComboBox CurrentIndexChanged Components
+\i (01:06:31) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox CurrentIndexChanged "Place_Bound_Top"
+\i (01:06:31) updateport VisibilityPane
+\i (01:06:35) QtSignal ShapeCreateDynDimWidget ShapeCreatorShapeType CurrentIndexChanged 1
+\i (01:06:38) QtSignal ShapeCreateDynDimWidget_RectangleWidget ShapeCreatorRectangleType CurrentIndexChanged +
+\i (01:06:38) QtSignal 1
+\i (01:06:39) QtSignal {MainWorkSpace.PropertyTab} Allegro_Property_Dock_Pane_Accordion_Container PropertySelectionFilterWidget DockedTabWidgetSwitch +
+\i (01:06:39) QtSignal "CP_ALLEGRO_PROPERTIES_DOCK"
+\i (01:06:47) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_width_edit editingFinished +
+\i (01:06:47) QtSignal 8
+\i (01:06:47) trapsize 204
+\i (01:06:47) trapsize 204
+\i (01:06:47) ucpedit 
+\i (01:06:47) updateport VisibilityPane
+\i (01:06:49) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_height_edit editingFinished +
+\i (01:06:49) QtSignal 8
+\i (01:06:49) trapsize 204
+\i (01:06:49) trapsize 204
+\i (01:06:49) ucpedit 
+\i (01:06:49) updateport VisibilityPane
+\i (01:07:05) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (01:07:05) ucp_shape_create_dyn_dim_mode 
+\i (01:07:06) updateport VisibilityPane
+\i (01:07:06) ucpedit 
+\i (01:07:06) updateport VisibilityPane
+\i (01:07:13) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox CurrentIndexChanged "Assembly_Top"
+\i (01:07:13) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox activated "Assembly_Top"
+\i (01:07:13) ucp_shape_create_dyn_dim_mode 
+\i (01:07:13) updateport VisibilityPane
+\i (01:07:13) ucpedit 
+\i (01:07:13) updateport VisibilityPane
+\i (01:07:15) QtSignal ucp_shape_create_dyn_dim UCPAddShape_Type CurrentIndexChanged 0
+\t (01:12:57) Performing Auto-Backup...
+\t (01:12:57) Auto-Backup successful
+\i (01:12:57) updateport ReportsPane
+\i (01:12:57) updateport VisibilityPane
+\i (01:12:57) updateport PropPane
+\i (01:14:44) pick grid -0.0020 0.0020
+\t (01:14:44) last pick:  -0.0020 0.0020
+\i (01:14:44) ucp_shape_create_dyn_dim 
+\t (01:14:44) last pick:  -0.0020 0.0020
+\i (01:15:55) pick grid point 0.8 1.45 
+\t (01:15:55) last pick:  0.8000 1.4500
+\i (01:15:55) updateport ReportsPane
+\i (01:15:55) updateport SearchPane
+\i (01:15:55) updateport VisibilityPane
+\i (01:15:55) updateport PropPane
+\i (01:15:56) ucpedit 
+\i (01:15:56) updateport VisibilityPane
+\i (01:16:07) zoom in 1 
+\i (01:16:07) setwindow pcb
+\i (01:16:07) zoom in 0.7437 -1.5057
+\i (01:16:07) trapsize 102
+\i (01:16:07) zoom in 1 
+\i (01:16:07) setwindow pcb
+\i (01:16:07) zoom in 0.7437 -1.5057
+\i (01:16:07) trapsize 51
+\i (01:16:08) zoom in 1 
+\i (01:16:08) setwindow pcb
+\i (01:16:08) zoom in 0.7437 -1.5056
+\i (01:16:08) trapsize 25
+\i (01:16:21) zoom out 1 
+\i (01:16:21) setwindow pcb
+\i (01:16:21) zoom out 0.7462 -1.4251
+\i (01:16:21) trapsize 51
+\i (01:16:21) zoom out 1 
+\i (01:16:21) setwindow pcb
+\i (01:16:21) zoom out 0.7463 -1.4251
+\i (01:16:21) trapsize 102
+\i (01:16:23) zoom out 1 
+\i (01:16:23) setwindow pcb
+\i (01:16:23) zoom out 0.0880 -0.7629
+\i (01:16:23) trapsize 204
+\i (01:16:23) zoom out 1 
+\i (01:16:23) setwindow pcb
+\i (01:16:23) zoom out 0.0881 -0.7628
+\i (01:16:23) trapsize 408
+\i (01:16:30) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (01:16:30) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:16:30) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:16:30) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:16:31) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:16:31) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:16:31) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (01:16:31) QtSignal ".125 / .250"
+\i (01:16:31) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (01:16:31) QtSignal ".025 / .125"
+\i (01:16:33) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (01:16:38) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (01:16:38) ucp_selection_mode 
+\i (01:16:38) ucpedit 
+\i (01:16:38) updateport VisibilityPane
+\i (01:16:39) pick grid 0.7438 -0.7315
+\t (01:16:39) last pick:  0.7438 -0.7315
+\i (01:16:39) ucp_shape_edit_mode 
+\i (01:16:39) updateport ReportsPane
+\i (01:16:39) updateport SearchPane
+\i (01:16:39) updateport VisibilityPane
+\i (01:16:39) updateport PropPane
+\i (01:16:39) ucpedit 
+\i (01:17:01) zoom in 1 
+\i (01:17:01) setwindow pcb
+\i (01:17:01) zoom in 0.2466 -0.0142
+\i (01:17:01) trapsize 204
+\i (01:17:01) zoom in 1 
+\i (01:17:01) setwindow pcb
+\i (01:17:01) zoom in 0.2466 -0.0142
+\i (01:17:01) trapsize 102
+\i (01:17:01) zoom in 1 
+\i (01:17:01) setwindow pcb
+\i (01:17:01) zoom in 0.2467 -0.0141
+\i (01:17:01) trapsize 51
+\i (01:17:01) zoom in 1 
+\i (01:17:01) setwindow pcb
+\i (01:17:01) zoom in 0.2467 -0.0141
+\i (01:17:01) trapsize 25
+\i (01:17:01) zoom in 1 
+\i (01:17:01) setwindow pcb
+\i (01:17:01) zoom in 0.2467 -0.0141
+\i (01:17:01) trapsize 13
+\i (01:17:01) zoom in 1 
+\i (01:17:01) setwindow pcb
+\i (01:17:01) zoom in 0.2467 -0.0141
+\i (01:17:01) trapsize 6
+\i (01:17:01) zoom in 1 
+\i (01:17:01) setwindow pcb
+\i (01:17:01) zoom in 0.2468 -0.0140
+\i (01:17:01) trapsize 3
+\i (01:17:02) zoom out 1 
+\i (01:17:02) setwindow pcb
+\i (01:17:02) zoom out 0.2468 -0.0140
+\i (01:17:02) trapsize 6
+\i (01:17:02) zoom out 1 
+\i (01:17:02) setwindow pcb
+\i (01:17:02) zoom out 0.2467 -0.0139
+\i (01:17:02) trapsize 13
+\i (01:17:02) zoom out 1 
+\i (01:17:02) setwindow pcb
+\i (01:17:02) zoom out 0.2466 -0.0139
+\i (01:17:02) trapsize 25
+\i (01:17:02) zoom out 1 
+\i (01:17:02) setwindow pcb
+\i (01:17:02) zoom out 0.2466 -0.0139
+\i (01:17:02) trapsize 51
+\i (01:17:02) zoom out 1 
+\i (01:17:02) setwindow pcb
+\i (01:17:02) zoom out 0.2465 -0.0138
+\i (01:17:02) trapsize 102
+\i (01:17:03) zoom in 1 
+\i (01:17:03) setwindow pcb
+\i (01:17:03) zoom in 0.2465 -0.0138
+\i (01:17:03) trapsize 51
+\i (01:17:09) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (01:17:10) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:17:10) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:17:10) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:17:10) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:17:10) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:17:10) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (01:17:10) QtSignal ".025 / .125"
+\i (01:17:10) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (01:17:10) QtSignal ".025 / .125"
+\i (01:17:12) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (01:17:12) QtSignal ".025 / .125"
+\i (01:17:16) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (01:17:16) QtSignal ".025 / .125"
+\i (01:17:17) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (01:17:17) QtSignal ".025 / .125"
+\i (01:17:18) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (01:17:18) QtSignal ".025 / .125"
+\i (01:17:18) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:17:18) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (01:17:19) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (01:17:25) pick grid 0.7521 0.0810
+\t (01:17:25) last pick:  0.7521 0.0810
+\i (01:17:32) zoom out 1 
+\i (01:17:32) setwindow pcb
+\i (01:17:32) zoom out 0.1619 -0.1514
+\i (01:17:32) trapsize 102
+\i (01:17:32) zoom out 1 
+\i (01:17:32) setwindow pcb
+\i (01:17:32) zoom out 0.1619 -0.1515
+\i (01:17:32) trapsize 204
+\i (01:17:35) pick grid 0.7409 0.1014
+\t (01:17:35) last pick:  0.7409 0.1014
+\i (01:17:38) prepopup 0.7654 0.0891
+\i (01:17:39) drag_start grid 0.7613 0.0198
+\i (01:17:39) drag_stop grid 0.7531 0.0239
+\i (01:17:39) drag shape main 
+\t (01:17:39) last pick:  0.7500 0.0198
+\i (01:17:39) updateport ReportsPane
+\i (01:17:39) updateport SearchPane
+\i (01:17:39) updateport PropPane
+\i (01:17:43) pick grid 0.7613 -0.0006
+\t (01:17:43) last pick:  0.7613 -0.0006
+\i (01:17:43) updateport ReportsPane
+\i (01:17:43) updateport SearchPane
+\i (01:17:43) updateport VisibilityPane
+\i (01:17:43) updateport PropPane
+\i (01:17:43) ucpedit 
+\i (01:17:44) prepopup 0.7531 0.0035
+\i (01:17:45) pop dyn_option_select @:@Delete 
+\i (01:17:45) ucp_delete 
+\i (01:17:45) updateport ReportsPane
+\i (01:17:45) updateport SearchPane
+\i (01:17:45) updateport VisibilityPane
+\i (01:17:45) updateport PropPane
+\i (01:17:45) ucpedit 
+\i (01:17:47) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (01:17:47) ucp_shape_create_dyn_dim_mode 
+\i (01:17:47) updateport VisibilityPane
+\i (01:17:47) ucpedit 
+\i (01:17:47) updateport VisibilityPane
+\i (01:17:53) pick grid -0.0012 0.0035
+\t (01:17:53) last pick:  -0.0012 0.0035
+\i (01:17:53) ucp_shape_create_dyn_dim 
+\t (01:17:53) last pick:  -0.0012 0.0035
+\i (01:18:06) pick grid point 0.8 1.45 
+\t (01:18:06) last pick:  0.8000 1.4500
+\i (01:18:06) updateport ReportsPane
+\i (01:18:06) updateport SearchPane
+\i (01:18:06) updateport PropPane
+\i (01:18:07) ucpedit 
+\i (01:18:07) updateport VisibilityPane
+\i (01:18:30) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (01:18:30) ucp_selection_mode 
+\i (01:18:30) ucpedit 
+\i (01:18:30) updateport VisibilityPane
+\i (01:18:31) pick grid 1.6991 -0.1514
+\t (01:18:31) last pick:  1.6991 -0.1514
+\i (01:18:32) zoom out 1 
+\i (01:18:32) setwindow pcb
+\i (01:18:32) zoom out 1.6991 -0.1555
+\i (01:18:32) trapsize 408
+\i (01:18:51) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton rightClicked
+\i (01:18:52) QtSignal AddPinPopUpMenu Add_Pin_using_Search clicked
+\i (01:18:52) ucp_add_pin_search_mode 
+\i (01:18:52) ucpedit 
+\i (01:18:52) QtSignal UCP_Add_Search_Pin m_libTableView dataChanged 0 0 100R110
+\i (01:18:52) updateport VisibilityPane
+\i (01:19:11) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 613 0 613 1 613 2
+\i (01:19:11) QtSignal UCP_Add_Search_Pin m_libTableView clicked 613 0
+\i (01:19:14) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 613 0 613 1 613 2
+\i (01:19:14) QtSignal UCP_Add_Search_Pin m_libTableView clicked 613 0
+\i (01:19:15) QtSignal UCP_Add_Search_Pin m_libTableView doubleClicked 613 0
+\i (01:19:15) ucp_add_pin 
+\t (01:19:15) UNDO_DEBUG: _any_db_mods: use the following to break in bufpend_ur or bufput_ur
+\t (01:19:15) UNDO_DEBUG: _any_db_mods: mask.state 1 rec_size 2192 active_id 1 count 2
+\t (01:19:15) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\t (01:19:15) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\t (01:19:15) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\i (01:19:20) pick grid -1.3740 0.9699
+\t (01:19:20) last pick:  -1.3740 0.9699
+\t (01:19:20) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\i (01:19:20) updateport ReportsPane
+\i (01:19:20) updateport SearchPane
+\i (01:19:20) updateport VisibilityPane
+\i (01:19:20) updateport PropPane
+\i (01:19:29) pick grid -1.3822 0.0565
+\t (01:19:29) last pick:  -1.3822 0.0565
+\t (01:19:29) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\i (01:19:29) updateport ReportsPane
+\i (01:19:29) updateport SearchPane
+\i (01:19:29) updateport PropPane
+\i (01:19:31) pick grid -1.3659 -0.9874
+\t (01:19:31) last pick:  -1.3659 -0.9874
+\t (01:19:31) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\i (01:19:31) updateport ReportsPane
+\i (01:19:31) updateport SearchPane
+\i (01:19:31) updateport PropPane
+\i (01:19:36) pick grid 1.3580 -0.5796
+\t (01:19:36) last pick:  1.3580 -0.5796
+\t (01:19:36) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\i (01:19:36) updateport ReportsPane
+\i (01:19:36) updateport SearchPane
+\i (01:19:36) updateport PropPane
+\i (01:19:38) pick grid 1.3824 0.6192
+\t (01:19:38) last pick:  1.3824 0.6192
+\t (01:19:38) Using 'SMD_RECTANGLE_1D1_0D6.pad'.
+\i (01:19:38) updateport ReportsPane
+\i (01:19:38) updateport SearchPane
+\i (01:19:38) updateport PropPane
+\i (01:19:39) esc 
+\i (01:19:39) updateport ReportsPane
+\i (01:19:39) updateport SearchPane
+\i (01:19:39) updateport PropPane
+\i (01:19:39) ucpedit 
+\i (01:19:40) updateport ReportsPane
+\i (01:19:40) updateport SearchPane
+\i (01:19:40) updateport VisibilityPane
+\i (01:19:40) updateport PropPane
+\i (01:19:41) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (01:19:41) ucp_selection_mode 
+\i (01:19:41) updateport ReportsPane
+\i (01:19:41) updateport SearchPane
+\i (01:19:41) updateport PropPane
+\i (01:19:41) ucpedit 
+\i (01:19:41) updateport ReportsPane
+\i (01:19:41) updateport SearchPane
+\i (01:19:41) updateport VisibilityPane
+\i (01:19:41) updateport PropPane
+\i (01:19:42) pick grid -1.1457 0.9699
+\t (01:19:42) last pick:  -1.1457 0.9699
+\i (01:19:42) updateport ReportsPane
+\i (01:19:42) updateport SearchPane
+\i (01:19:42) updateport PropPane
+\i (01:20:27) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (01:20:27) QtSignal "-1.3"
+\i (01:20:27) updateport ReportsPane
+\i (01:20:27) updateport SearchPane
+\i (01:20:27) updateport PropPane
+\i (01:20:45) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (01:20:45) QtSignal "+1.375"
+\i (01:20:45) updateport ReportsPane
+\i (01:20:45) updateport SearchPane
+\i (01:20:45) updateport PropPane
+\i (01:22:03) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (01:22:03) QtSignal "-0.075"
+\i (01:22:03) updateport ReportsPane
+\i (01:22:03) updateport SearchPane
+\i (01:22:03) updateport PropPane
+\i (01:22:15) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (01:22:15) QtSignal "+0.05"
+\i (01:22:15) updateport ReportsPane
+\i (01:22:15) updateport SearchPane
+\i (01:22:15) updateport PropPane
+\i (01:22:24) pick grid -1.0886 0.2033
+\t (01:22:24) last pick:  -1.0886 0.2033
+\i (01:22:24) updateport ReportsPane
+\i (01:22:24) updateport SearchPane
+\i (01:22:24) updateport PropPane
+\i (01:22:36) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (01:22:36) QtSignal "+0.075"
+\i (01:22:36) updateport ReportsPane
+\i (01:22:36) updateport SearchPane
+\i (01:22:37) updateport PropPane
+\i (01:22:44) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (01:22:44) QtSignal "-0.05"
+\i (01:22:44) updateport ReportsPane
+\i (01:22:44) updateport SearchPane
+\i (01:22:44) updateport PropPane
+\i (01:22:57) pick grid -1.1049 -0.9629
+\t (01:22:57) last pick:  -1.1049 -0.9629
+\i (01:22:57) updateport ReportsPane
+\i (01:22:57) updateport SearchPane
+\i (01:22:57) updateport PropPane
+\i (01:23:17) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (01:23:17) QtSignal "+0.075"
+\i (01:23:17) updateport ReportsPane
+\i (01:23:17) updateport SearchPane
+\i (01:23:17) updateport PropPane
+\i (01:23:34) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (01:23:34) QtSignal "+0.025"
+\i (01:23:34) updateport ReportsPane
+\i (01:23:34) updateport SearchPane
+\i (01:23:34) updateport PropPane
+\i (01:23:38) pick grid 1.6515 -0.6611
+\t (01:23:38) last pick:  1.6515 -0.6611
+\i (01:23:38) updateport ReportsPane
+\i (01:23:38) updateport SearchPane
+\i (01:23:38) updateport PropPane
+\i (01:23:47) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (01:23:47) QtSignal "-0.05"
+\i (01:23:47) updateport ReportsPane
+\i (01:23:47) updateport SearchPane
+\i (01:23:47) updateport PropPane
+\i (01:24:48) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (01:24:48) QtSignal "-0.375"
+\i (01:24:48) updateport ReportsPane
+\i (01:24:48) updateport SearchPane
+\i (01:24:48) updateport PropPane
+\i (01:24:51) pick grid 1.7739 0.6111
+\t (01:24:51) last pick:  1.7739 0.6111
+\i (01:24:51) updateport ReportsPane
+\i (01:24:51) updateport SearchPane
+\i (01:24:51) updateport PropPane
+\i (01:25:01) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (01:25:01) QtSignal "-0.075"
+\i (01:25:01) updateport ReportsPane
+\i (01:25:01) updateport SearchPane
+\i (01:25:01) updateport PropPane
+\i (01:25:34) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (01:25:34) QtSignal "+0.325"
+\i (01:25:34) updateport ReportsPane
+\i (01:25:34) updateport SearchPane
+\i (01:25:34) updateport PropPane
+\i (01:25:37) pick grid 3.6822 -0.0495
+\t (01:25:37) last pick:  3.6822 -0.0495
+\i (01:26:12) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (01:26:12) ucp_shape_create_dyn_dim_mode 
+\i (01:26:12) updateport VisibilityPane
+\i (01:26:13) ucpedit 
+\i (01:26:13) updateport VisibilityPane
+\i (01:26:21) QtSignal UCPShapeAddViaDynDim ClassesDropDownComboBox CurrentIndexChanged Silkscreen
+\i (01:26:21) QtSignal UCPShapeAddViaDynDim ClassesDropDownComboBox activated Silkscreen
+\i (01:26:21) ucp_shape_create_dyn_dim_mode 
+\i (01:26:21) updateport VisibilityPane
+\i (01:26:21) ucpedit 
+\i (01:26:21) updateport VisibilityPane
+\i (01:26:23) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox CurrentIndexChanged "Silkscreen_Top"
+\i (01:26:23) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox activated "Silkscreen_Top"
+\i (01:26:23) ucp_shape_create_dyn_dim_mode 
+\i (01:26:23) updateport VisibilityPane
+\i (01:26:23) ucpedit 
+\i (01:26:23) updateport VisibilityPane
+\i (01:32:30) pick grid -0.0040 -0.0006
+\t (01:32:30) last pick:  -0.0040 -0.0006
+\i (01:32:30) ucp_shape_create_dyn_dim 
+\t (01:32:30) last pick:  -0.0040 -0.0006
+\i (01:32:59) pick grid point 2.1 1.7 
+\t (01:32:59) last pick:  2.1000 1.7000
+\i (01:32:59) updateport ReportsPane
+\i (01:32:59) updateport SearchPane
+\i (01:32:59) updateport VisibilityPane
+\i (01:32:59) updateport PropPane
+\i (01:32:59) ucpedit 
+\i (01:32:59) updateport VisibilityPane
+\i (01:35:45) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (01:35:45) ucp_selection_mode 
+\i (01:35:45) ucpedit 
+\i (01:35:45) updateport VisibilityPane
+\i (01:36:14) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (01:36:14) ucp_shape_create_dyn_dim_mode 
+\i (01:36:14) updateport VisibilityPane
+\i (01:36:14) ucpedit 
+\i (01:36:14) updateport VisibilityPane
+\i (01:36:15) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton rightClicked
+\i (01:36:21) QtSignal ShapeCreateDynDimWidget ShapeCreatorShapeType CurrentIndexChanged 2
+\i (01:38:08) pick grid -2.3119 0.9536
+\t (01:38:08) last pick:  -2.3119 0.9536
+\i (01:38:08) ucp_shape_create_dyn_dim 
+\t (01:38:08) last pick:  -2.3119 0.9536
+\i (01:38:28) pick grid point -2.3 0.95 
+\t (01:38:28) last pick:  -2.3000 0.9500
+\i (01:38:38) pick grid -2.3119 0.8476
+\t (01:38:38) last pick:  -2.3119 0.8476
+\i (01:38:38) updateport ReportsPane
+\i (01:38:38) updateport SearchPane
+\i (01:38:38) updateport PropPane
+\i (01:38:38) ucpedit 
+\i (01:38:38) updateport VisibilityPane
+\i (01:38:50) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (01:38:50) ucp_selection_mode 
+\i (01:38:50) ucpedit 
+\i (01:38:50) updateport VisibilityPane
+\i (01:38:54) pick grid -2.3853 0.9373
+\t (01:38:54) last pick:  -2.3853 0.9373
+\i (01:39:08) pick grid -2.3527 0.9862
+\t (01:39:08) last pick:  -2.3527 0.9862
+\i (01:39:12) prepopup -2.3608 0.8883
+\i (01:39:13) pop dyn_option_select @:@Delete 
+\i (01:39:13) ucp_delete 
+\i (01:39:13) updateport ReportsPane
+\i (01:39:13) updateport SearchPane
+\i (01:39:13) updateport PropPane
+\i (01:39:14) ucpedit 
+\i (01:39:14) updateport VisibilityPane
+\i (01:39:15) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (01:39:15) ucp_shape_create_dyn_dim_mode 
+\i (01:39:15) updateport VisibilityPane
+\i (01:39:15) ucpedit 
+\i (01:39:15) updateport VisibilityPane
+\i (01:39:18) QtSignal ucp_shape_create_dyn_dim UCPAddShape_Type CurrentIndexChanged 1
+\i (01:39:28) pick grid -2.3853 0.9944
+\t (01:39:28) last pick:  -2.3853 0.9944
+\i (01:39:28) ucp_shape_create_dyn_dim 
+\t (01:39:28) last pick:  -2.3853 0.9944
+\i (01:40:00) pick grid point -2.3 0.95 
+\t (01:40:00) last pick:  -2.3000 0.9500
+\i (01:40:00) updateport ReportsPane
+\i (01:40:00) updateport SearchPane
+\i (01:40:00) updateport PropPane
+\i (01:40:00) ucpedit 
+\i (01:40:00) updateport VisibilityPane
+\i (01:40:05) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (01:40:05) ucp_selection_mode 
+\i (01:40:05) ucpedit 
+\i (01:40:05) updateport VisibilityPane
+\i (01:40:06) pick grid -2.4342 1.0188
+\t (01:40:06) last pick:  -2.4342 1.0188
+\i (01:40:09) pick grid -2.4342 0.9291
+\t (01:40:09) last pick:  -2.4342 0.9291
+\i (01:40:10) pick grid dbl -2.4342 0.9291
+\t (01:40:10) last pick:  -2.4342 0.9291
+\i (01:40:11) pick grid -2.3853 0.9944
+\t (01:40:11) last pick:  -2.3853 0.9944
+\i (01:40:54) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (01:40:54) QtSignal "-0.0751"
+\i (01:40:54) updateport ReportsPane
+\i (01:40:54) updateport SearchPane
+\i (01:40:54) updateport PropPane
+\i (01:41:07) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (01:41:07) QtSignal "-0.05"
+\i (01:41:07) updateport ReportsPane
+\i (01:41:07) updateport SearchPane
+\i (01:41:07) updateport PropPane
+\i (01:41:13) pick grid 3.6496 0.0810
+\t (01:41:13) last pick:  3.6496 0.0810
+\i (01:41:15) pick grid -2.4261 0.9128
+\t (01:41:15) last pick:  -2.4261 0.9128
+\i (01:41:24) pick grid 3.9105 0.1381
+\t (01:41:24) last pick:  3.9105 0.1381
+\i (01:41:50) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddRefdesButton leftClicked
+\i (01:41:50) ucp_add_refdes_mode 
+\i (01:41:50) ucpedit 
+\i (01:41:50) QtSignal UCP_Refdes_add cb_textBlock CurrentIndexChanged " 1 (0.4064, 0.6350)"
+\i (01:41:50) QtSignal UCP_Refdes_add cb_style CurrentIndexChanged "No Style"
+\i (01:41:50) QtSignal UCP_Refdes_add cb_font CurrentIndexChanged "Agency FB"
+\i (01:41:50) updateport ReportsPane
+\i (01:41:50) updateport SearchPane
+\i (01:41:50) updateport VisibilityPane
+\i (01:41:50) updateport PropPane
+\i (01:41:56) QtSignal UCP_Refdes_add refDes editingFinished "U*"
+\i (01:42:01) QtSignal UCP_Refdes_add le_height editingFinished "0.8 mm"
+\i (01:42:01) updateport ReportsPane
+\i (01:42:01) updateport SearchPane
+\i (01:42:01) updateport PropPane
+\i (01:42:04) QtSignal UCP_Refdes_add le_height editingFinished "0.8 MM"
+\i (01:42:04) QtSignal UCP_Refdes_add addRefdesButton clicked
+\i (01:42:04) ucp_add_refdes 
+\i (01:42:04) pick 0.0000 5.0800
+\i (01:42:04) setwindow pcb
+\e (01:42:04) ERROR(SPMHA1-73): Text line is outside of the extents.
+\i (01:42:04) ucp_add_refdes 
+\i (01:42:04) pick 0.0000 0.0000
+\i (01:42:04) setwindow pcb
+\i (01:42:04) setwindow pcb
+\i (01:42:04) ucp_selection_mode 
+\i (01:42:04) updateport ReportsPane
+\i (01:42:04) updateport SearchPane
+\i (01:42:04) updateport VisibilityPane
+\i (01:42:04) updateport PropPane
+\i (01:42:04) ucpedit 
+\i (01:42:04) updateport VisibilityPane
+\i (01:42:07) QtSignal Allegro_Command_Toolbar AQCommandToolbarMoveButton leftClicked
+\i (01:42:07) ucp_move_mode 
+\i (01:42:07) ucpedit 
+\i (01:42:07) QtSignal UCPMove XSpacingComboBox CurrentIndexChanged Default
+\i (01:42:07) QtSignal UCPMove YSpacingComboBox CurrentIndexChanged Default
+\i (01:42:07) QtSignal UCPMove UCPMoveEtchMode CurrentIndexChanged 1
+\i (01:42:07) QtSignal UCPMove UCPMoveDisplayMode CurrentIndexChanged 0
+\i (01:42:07) updateport VisibilityPane
+\i (01:42:09) pick grid 0.3059 0.4072
+\t (01:42:09) last pick:  0.3059 0.4072
+\i (01:42:09) ucp_move 
+\t (01:42:09) last pick:  0.3059 0.4072
+\t (01:42:09) Pick new location for the element(s).
+\i (01:42:12) pick grid 0.0613 2.1605
+\t (01:42:12) last pick:  0.0613 2.1605
+\i (01:42:12) updateport ReportsPane
+\i (01:42:12) updateport SearchPane
+\i (01:42:13) updateport PropPane
+\i (01:42:13) ucpedit 
+\i (01:42:13) updateport VisibilityPane
+\i (01:42:16) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (01:42:16) ucp_selection_mode 
+\i (01:42:16) ucpedit 
+\i (01:42:16) updateport VisibilityPane
+\i (01:42:39) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton rightClicked
+\i (01:42:42) QtSignal {MainWorkSpace.PropertyTab} Allegro_Property_Dock_Pane_Accordion_Container PropertySelectionFilterWidget DockedTabWidgetSwitch +
+\i (01:42:42) QtSignal "CP_ALLEGRO_PROPERTIES_DOCK"
+\i (01:42:52) pick grid 0.9991 2.2013
+\t (01:42:52) last pick:  0.9991 2.2013
+\i (01:42:53) drag_start grid 1.9941 2.3400
+\i (01:42:53) drag_stop 1.9941 2.3563
+\t (01:42:57) Performing Auto-Backup...
+\t (01:42:58) Auto-Backup successful
+\i (01:42:58) updateport ReportsPane
+\i (01:42:58) updateport VisibilityPane
+\i (01:42:58) updateport PropPane
+\i (01:43:01) pick grid 0.0450 0.9536
+\t (01:43:01) last pick:  0.0450 0.9536
+\i (01:43:05) pick grid 0.2815 1.4592
+\t (01:43:05) last pick:  0.2815 1.4592
+\i (01:43:05) ucp_shape_edit_mode 
+\i (01:43:06) updateport ReportsPane
+\i (01:43:06) updateport SearchPane
+\i (01:43:06) updateport VisibilityPane
+\i (01:43:06) updateport PropPane
+\i (01:43:06) ucpedit 
+\i (01:43:12) pick grid 1.8310 1.7120
+\t (01:43:12) last pick:  1.8310 1.7120
+\i (01:43:12) ucp_selection_mode 
+\i (01:43:12) ucp_shape_edit_mode 
+\i (01:43:12) updateport ReportsPane
+\i (01:43:12) updateport SearchPane
+\i (01:43:12) updateport VisibilityPane
+\i (01:43:12) updateport PropPane
+\i (01:43:13) ucpedit 
+\i (01:43:15) pick grid 2.3855 3.3594
+\t (01:43:15) last pick:  2.3855 3.3594
+\i (01:43:15) updateport ReportsPane
+\i (01:43:15) updateport SearchPane
+\i (01:43:15) updateport VisibilityPane
+\i (01:43:15) updateport PropPane
+\i (01:43:18) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton rightClicked
+\i (01:43:21) QtSignal Allegro_Command_Toolbar AQCommandToolbarTraceButton leftClicked
+\i (01:43:21) ucp_trace_slide_mode 
+\i (01:43:21) ucpedit 
+\i (01:43:21) updateport VisibilityPane
+\i (01:43:22) QtSignal Allegro_Command_Toolbar AQCommandToolbarTraceButton rightClicked
+\i (01:43:23) QtSignal Allegro_Command_Toolbar AQCommandToolbarTraceButton rightClicked
+\i (01:43:24) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddConnectButton rightClicked
+\i (01:43:28) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (01:43:28) ucp_shape_create_dyn_dim_mode 
+\i (01:43:28) updateport VisibilityPane
+\i (01:43:28) ucpedit 
+\i (01:43:29) updateport VisibilityPane
+\i (01:43:29) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton rightClicked
+\i (01:43:46) QtSignal VisibilityLayersViewsWidget All_On clicked
+\i (01:43:48) QtSignal VisibilityLayersViewsWidget All_On clicked
+\i (01:43:50) QtSignal VisibilityLayersWidget VisLayersObjectsAccordion headerClicked 0
+\i (01:43:52) QtSignal VisibilityLayersWidget VisLayersObjectsAccordion headerClicked 1
+\i (01:43:53) QtSignal VisibilityLayersWidget VisLayerComponentsAccordion headerClicked 0
+\i (01:43:54) QtSignal VisibilityLayersWidget VisLayerComponentsAccordion headerClicked 1
+\i (01:43:54) QtSignal VisibilityLayersWidget VisLayerManufacturingAccordion headerClicked 0
+\i (01:43:57) QtSignal VisibilityLayersWidget VisLayerManufacturingAccordion headerClicked 1
+\i (01:43:59) QtSignal VisibilityLayersWidget VisLayersRigidFlexAccordion headerClicked 0
+\i (01:44:00) QtSignal VisibilityLayersWidget VisLayersRigidFlexAccordion headerClicked 1
+\i (01:44:00) QtSignal VisibilityLayersWidget VisLayersSurfaceFinishesAccordion headerClicked 0
+\i (01:44:01) QtSignal VisibilityLayersWidget VisLayersSurfaceFinishesAccordion headerClicked 1
+\i (01:44:02) QtSignal VisibilityLayersWidget VisLayersDataLayersAccordion headerClicked 0
+\i (01:44:02) QtSignal VisibilityLayersWidget VisLayersDataLayersAccordion headerClicked 1
+\i (01:44:30) updateport VisibilityPane
+\i (01:44:31) QtSignal DisplayGeneral DisplayGeneralMode CurrentIndexChanged 1
+\i (01:44:33) QtSignal UCP3DSystemDockWidget 3DXSystemDesignPanel refresh
+\i (01:44:33) ucpedit 
+\i (01:44:33) updateport VisibilityPane
+\i (01:44:40) QtSignal Allegro_Command_Toolbar_3D AQCommandToolbarSelectButton leftClicked
+\i (01:44:55) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Pastemask_Top" +
+\i (01:44:55) QtSignal 1
+\i (01:44:55) updateport ReportsPane
+\i (01:44:55) updateport SearchPane
+\i (01:44:55) updateport PropPane
+\i (01:44:57) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Pastemask_Top" +
+\i (01:44:57) QtSignal 0
+\i (01:44:57) updateport ReportsPane
+\i (01:44:57) updateport SearchPane
+\i (01:44:57) updateport PropPane
+\i (01:44:57) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Pastemask_Top" +
+\i (01:44:57) QtSignal 1
+\i (01:44:57) updateport ReportsPane
+\i (01:44:57) updateport SearchPane
+\i (01:44:58) updateport PropPane
+\i (01:44:58) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Pastemask_Top" +
+\i (01:44:58) QtSignal 0
+\i (01:44:58) updateport ReportsPane
+\i (01:44:58) updateport SearchPane
+\i (01:44:58) updateport PropPane
+\i (01:45:00) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Pastemask_Bottom" +
+\i (01:45:00) QtSignal 1
+\i (01:45:00) updateport ReportsPane
+\i (01:45:00) updateport SearchPane
+\i (01:45:00) updateport PropPane
+\i (01:45:01) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Pastemask_Top" +
+\i (01:45:01) QtSignal 1
+\i (01:45:01) updateport ReportsPane
+\i (01:45:01) updateport SearchPane
+\i (01:45:01) updateport PropPane
+\i (01:45:04) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Pastemask_Top" +
+\i (01:45:04) QtSignal 0
+\i (01:45:04) updateport ReportsPane
+\i (01:45:04) updateport SearchPane
+\i (01:45:04) updateport PropPane
+\i (01:45:06) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Pastemask_Top" +
+\i (01:45:06) QtSignal 1
+\i (01:45:06) updateport ReportsPane
+\i (01:45:06) updateport SearchPane
+\i (01:45:06) updateport PropPane
+\i (01:45:13) QtSignal {MainWorkSpace.PropertyTab} PropertyStatusWidget 3d_model_import clicked
+\i (01:45:13) ucpedit 
+\i (01:45:13) updateport VisibilityPane
+\i (01:45:24) QtFillin filesystem "SOT23-5.stp" "../STEP/SOT23-5.stp"
+\i (01:45:25) updateport ReportsPane
+\i (01:45:25) updateport SearchPane
+\i (01:45:25) updateport PropPane
+\i (01:45:48) QtSignal Algro3DViewCameraWidget Algro3DViewTopAction triggered
+\i (01:45:50) QtSignal Algro3DViewCameraWidget Algro3DViewTopAction triggered 
+\i (01:45:50) QtSignal Algro3DViewCameraWidget Algro3DViewBottomAction triggered 
+\i (01:45:51) ucp_switchview 
+\i (01:45:51) QtSignal UCP_Add_Search_Pin m_libTableView dataChanged 0 0 100R110
+\i (01:45:52) ucpedit 
+\i (01:45:52) updateport VisibilityPane
+\i (01:46:05) QtSignal DisplayGeneral DisplayGeneralMode CurrentIndexChanged 1
+\i (01:46:05) ucpedit 
+\i (01:46:05) updateport VisibilityPane
+\i (01:46:10) QtSignal Algro3DViewCameraWidget Algro3DViewBackAction triggered
+\i (01:46:15) QtSignal Algro3DViewCameraWidget Algro3DViewFrontAction triggered
+\i (01:46:18) QtSignal Algro3DViewCameraWidget Algro3DViewTopAction triggered
+\i (01:46:51) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Silkscreen_Bottom" +
+\i (01:46:51) QtSignal 0
+\i (01:46:51) updateport ReportsPane
+\i (01:46:51) updateport SearchPane
+\i (01:46:51) updateport PropPane
+\i (01:46:52) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Silkscreen_Bottom" +
+\i (01:46:52) QtSignal 1
+\i (01:46:52) updateport ReportsPane
+\i (01:46:52) updateport SearchPane
+\i (01:46:52) updateport PropPane
+\i (01:46:56) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Silkscreen_Top" +
+\i (01:46:56) QtSignal 0
+\i (01:46:56) updateport ReportsPane
+\i (01:46:56) updateport SearchPane
+\i (01:46:56) updateport PropPane
+\i (01:46:57) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Silkscreen_Top" +
+\i (01:46:57) QtSignal 1
+\i (01:46:57) updateport ReportsPane
+\i (01:46:57) updateport SearchPane
+\i (01:46:57) updateport PropPane
+\i (01:46:59) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Silkscreen_Top" +
+\i (01:46:59) QtSignal 0
+\i (01:46:59) updateport ReportsPane
+\i (01:46:59) updateport SearchPane
+\i (01:46:59) updateport PropPane
+\i (01:47:00) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Silkscreen_Top" +
+\i (01:47:00) QtSignal 1
+\i (01:47:00) updateport ReportsPane
+\i (01:47:00) updateport SearchPane
+\i (01:47:00) updateport PropPane
+\i (01:47:01) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Silkscreen_Top" +
+\i (01:47:01) QtSignal 0
+\i (01:47:01) updateport ReportsPane
+\i (01:47:01) updateport SearchPane
+\i (01:47:01) updateport PropPane
+\i (01:47:02) QtSignal VisibilityLayersObjArWidget VisLayerTable layerVisibilityChanged "Silkscreen_Top" +
+\i (01:47:02) QtSignal 1
+\i (01:47:02) updateport ReportsPane
+\i (01:47:02) updateport SearchPane
+\i (01:47:02) updateport PropPane
+\i (01:48:28) QtSignal DisplayGeneral DisplayGeneralMode CurrentIndexChanged 0
+\i (01:48:29) ucpedit 
+\i (01:48:29) updateport VisibilityPane
+\i (01:48:33) save_as 
+\i (01:48:37) fillin "menu_cancel"
+\i (01:48:37) ucpedit 
+\i (01:48:37) updateport VisibilityPane
+\i (01:48:39) dbdoctor 
+\i (01:48:41) setwindow form.dbdoctor_allegro
+\i (01:48:41) FORM dbdoctor_allegro drc YES 
+\i (01:48:41) FORM dbdoctor_allegro shapes YES 
+\i (01:48:43) FORM dbdoctor_allegro execute  
+\t (01:48:43) Dbdoctor in progress - wait...
+\t (01:48:43) Checking db records
+\t (01:48:43)     checking for orphans...
+\t (01:48:43)     Checked 100 percent
+\t (01:48:43) Regenerating DRC
+\t (01:48:43)   Original DRC errors: 0
+\t (01:48:43) Performing DRC...
+\t (01:48:43) No DRC errors detected.
+\t (01:48:43)   Updated DRC errors:  0
+\i (01:48:43) setwindow pcb
+\i (01:48:43) QtSignal m_dockWsQtWidgetContents m_domainSelector currentChanged
+\i (01:48:43) QtSignal m_dockWsQtWidgetContents m_domainSelector currentChanged Electrical
+\w (01:48:44) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\t (01:48:44) Done dbdoctor.
+\t (01:48:44) Dbdoctor completed.
+\i (01:48:44) updateport ReportsPane
+\i (01:48:44) updateport SearchPane
+\i (01:48:44) updateport PropPane
+\i (01:48:44) QtSignal UCP3DSystemDockWidget 3DXSystemDesignPanel refresh
+\i (01:48:57) setwindow form.dbdoctor_allegro
+\i (01:48:57) FORM dbdoctor_allegro close  
+\i (01:48:57) setwindow pcb
+\i (01:48:57) ucpedit 
+\i (01:48:57) updateport VisibilityPane
+\i (01:48:59) save_as 
+\i (01:49:25) fillin "sot23-5_dbv.dra"
+\t (01:49:26) Symbol 'sot23-5_dbv.psm' created.
+\i (01:49:26) updateport ReportsPane
+\i (01:49:26) updateport SearchPane
+\i (01:49:26) updateport VisibilityPane
+\i (01:49:26) updateport PropPane
+\i (01:49:26) ucpedit 
+\i (01:49:26) updateport VisibilityPane
+\i (01:49:30) QtSignal UCP3DSystemDockWidget 3DXSystemDesignPanel refresh
+\t (01:49:33) Pick point (10500.0 8500.0) changed to origin (0.0, 0.0)
+\i (01:49:34) opencd C:/Cadence/GITGERSI/ORCAD_LABORATORIES/workspace/libraries/footprints/Untitled_1.dra 
+\t (01:49:34) Opening existing design...
+\i (01:49:34) trapsize 10500
+\d (01:49:35) Design opened: C:/Cadence/GITGERSI/ORCAD_LABORATORIES/workspace/libraries/footprints/Untitled_1.dra
+\i (01:49:36) QtSignal m_dockWsQtWidgetContents m_domainSelector currentChanged
+\i (01:49:36) QtSignal m_dockWsQtWidgetContents m_domainSelector currentChanged Electrical
+\w (01:49:36) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (01:49:37) trapsize 1069
+\i (01:49:37) trapsize 1024
+\i (01:49:37) QtSignal ucp_shape_create_dyn_dim UCPAddShape_Type CurrentIndexChanged 1
+\i (01:49:37) updateport VisibilityPane
+\i (01:49:37) updateport PropPane
+\i (01:49:37) updateport CVPane
+\i (01:49:37) ucpedit 
+\i (01:49:37) updateport VisibilityPane
+\i (01:49:42) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton rightClicked
+\i (01:49:43) QtSignal AddPinPopUpMenu Padstack_Editor clicked
+\i (01:49:43) ucp_padstack_editor_mode 
+\w (02:10:45) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (02:10:45) QtSignal UCP_Add_Pin m_options CurrentIndexChanged 0
+\i (02:10:45) QtSignal UCP_Add_Pin m_arrayTypeOptions CurrentIndexChanged 0
+\i (02:10:45) QtSignal UCP_Add_Pin m_yOrder CurrentIndexChanged 1
+\i (02:10:45) QtSignal UCP_Add_Pin m_xOrder CurrentIndexChanged 1
+\i (02:10:45) QtSignal UCP_Add_Pin m_rotation CurrentIndexChanged 0
+\i (02:10:45) QtSignal UCP_Add_Pin m_addModeOptions CurrentIndexChanged 1
+\t (02:10:45) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:10:45) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:10:45) ucp_add_pin 
+\t (02:10:45) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:10:45) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:10:45) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:10:45) updateport ReportsPane
+\i (02:10:45) updateport SearchPane
+\i (02:10:45) updateport PropPane
+\i (02:10:47) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (02:10:47) ucp_shape_create_dyn_dim_mode 
+\i (02:10:47) updateport ReportsPane
+\i (02:10:47) updateport SearchPane
+\i (02:10:47) updateport VisibilityPane
+\i (02:10:47) updateport PropPane
+\i (02:10:47) ucpedit 
+\i (02:10:47) QtSignal UCPShapeAddViaDynDim ClassesDropDownComboBox CurrentIndexChanged Components
+\i (02:10:47) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox CurrentIndexChanged "Place_Bound_Top"
+\i (02:10:47) updateport VisibilityPane
+\i (02:10:49) QtSignal ShapeCreateDynDimWidget ShapeCreatorShapeType CurrentIndexChanged 1
+\i (02:10:50) QtSignal ShapeCreateDynDimWidget_RectangleWidget ShapeCreatorRectangleType CurrentIndexChanged +
+\i (02:10:50) QtSignal 1
+\i (02:10:53) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox CurrentIndexChanged "Assembly_Top"
+\i (02:10:53) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox activated "Assembly_Top"
+\i (02:10:53) ucp_shape_create_dyn_dim_mode 
+\i (02:10:53) updateport VisibilityPane
+\i (02:10:53) ucpedit 
+\i (02:10:53) updateport VisibilityPane
+\i (02:10:55) QtSignal ucp_shape_create_dyn_dim UCPAddShape_Type CurrentIndexChanged 0
+\i (02:10:56) QtSignal {MainWorkSpace.PropertyTab} Allegro_Property_Dock_Pane_Accordion_Container PropertySelectionFilterWidget DockedTabWidgetSwitch +
+\i (02:10:56) QtSignal "CP_ALLEGRO_PROPERTIES_DOCK"
+\i (02:10:58) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget ParameterUnitOptions CurrentIndexChanged +
+\i (02:10:58) QtSignal 0
+\w (02:10:58) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (02:10:58) trapsize 26012
+\i (02:10:58) trapsize 26012
+\w (02:10:59) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (02:10:59) trapsize 26012
+\t (02:10:59) Performing DRC...
+\t (02:10:59) No DRC errors detected.
+\i (02:10:59) updateport ReportsPane
+\i (02:10:59) updateport SearchPane
+\i (02:10:59) updateport PropPane
+\i (02:10:59) ucpedit 
+\i (02:10:59) updateport VisibilityPane
+\i (02:11:06) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_width_edit editingFinished +
+\i (02:11:06) QtSignal 8
+\i (02:11:06) trapsize 26012
+\i (02:11:06) trapsize 26012
+\i (02:11:06) trapsize 26012
+\i (02:11:06) ucpedit 
+\i (02:11:06) updateport VisibilityPane
+\i (02:11:07) QtSignal {MainWorkSpace.PropertyTab} PropertyParameterWidget extent_height_edit editingFinished +
+\i (02:11:07) QtSignal 8
+\i (02:11:07) trapsize 482
+\i (02:11:07) trapsize 482
+\i (02:11:07) trapsize 482
+\i (02:11:07) ucpedit 
+\i (02:11:08) updateport VisibilityPane
+\i (02:11:13) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (02:11:13) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (02:11:14) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (02:11:14) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (02:11:14) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (02:11:14) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (02:11:14) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged
+\i (02:11:14) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMM selectionChanged +
+\i (02:11:14) QtSignal ".025 / .125"
+\i (02:11:15) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (02:11:15) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsMils selectionChanged
+\i (02:11:16) QtSignal UCPQuickAccessToolbarGridsWidget UCPQuickAccessToolbarGridsWidget_Visibility CurrentIndexChanged +
+\i (02:11:16) QtSignal 0
+\i (02:11:16) updateport VisibilityPane
+\i (02:11:16) QtSignal UCPTopQuickAccessToolbar UCPQuickAccessToolbar_Grids mouseReleased
+\i (02:11:19) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (02:11:19) ucp_shape_create_dyn_dim_mode 
+\i (02:11:19) updateport VisibilityPane
+\i (02:11:19) ucpedit 
+\i (02:11:19) updateport VisibilityPane
+\i (02:11:31) pick grid 0.0000 0.0193
+\t (02:11:31) last pick:  0.0000 0.0193
+\i (02:11:31) ucp_shape_create_dyn_dim 
+\t (02:11:31) last pick:  0.0000 0.0193
+\i (02:12:30) pick grid point 0.825 1.5 
+\t (02:12:30) last pick:  0.8250 1.5000
+\i (02:12:30) updateport ReportsPane
+\i (02:12:30) updateport SearchPane
+\i (02:12:30) updateport VisibilityPane
+\i (02:12:30) updateport PropPane
+\i (02:12:30) ucpedit 
+\i (02:12:30) updateport VisibilityPane
+\i (02:13:38) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton rightClicked
+\i (02:13:39) QtSignal AddPinPopUpMenu Add_Pin_using_Search clicked
+\i (02:13:39) ucp_add_pin_search_mode 
+\i (02:13:39) ucpedit 
+\i (02:13:40) QtSignal UCP_Add_Search_Pin m_libTableView dataChanged 0 0 100R110
+\i (02:13:40) updateport VisibilityPane
+\i (02:13:53) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 614 0 614 1 614 2
+\i (02:13:53) QtSignal UCP_Add_Search_Pin m_libTableView clicked 614 0
+\i (02:13:53) QtSignal UCP_Add_Search_Pin m_libTableView doubleClicked 614 0
+\i (02:13:53) ucp_add_pin 
+\t (02:13:53) UNDO_DEBUG: _any_db_mods: use the following to break in bufpend_ur or bufput_ur
+\t (02:13:53) UNDO_DEBUG: _any_db_mods: mask.state 1 rec_size 2192 active_id 1 count 2
+\t (02:13:53) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:13:53) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:13:53) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:14:05) QtSignal UCP_Add_Pin m_addModeOptions CurrentIndexChanged 0
+\i (02:15:46) esc 
+\i (02:15:46) updateport ReportsPane
+\i (02:15:46) updateport SearchPane
+\i (02:15:46) updateport PropPane
+\i (02:15:46) ucpedit 
+\i (02:15:46) updateport VisibilityPane
+\i (02:15:58) pick grid 0.8193 -0.6843
+\t (02:15:58) last pick:  0.8193 -0.6843
+\i (02:15:58) ucp_add_pin 
+\t (02:15:58) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:15:58) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:15:58) updateport ReportsPane
+\i (02:15:58) updateport SearchPane
+\i (02:15:58) updateport VisibilityPane
+\i (02:15:58) updateport PropPane
+\i (02:16:00) esc 
+\i (02:16:00) updateport ReportsPane
+\i (02:16:00) updateport SearchPane
+\i (02:16:00) updateport PropPane
+\i (02:16:00) ucpedit 
+\i (02:16:00) updateport ReportsPane
+\i (02:16:00) updateport SearchPane
+\i (02:16:00) updateport VisibilityPane
+\i (02:16:00) updateport PropPane
+\i (02:16:03) undo 
+\i (02:16:03) trapsize 482
+\i (02:16:03) updateport ReportsPane
+\i (02:16:03) updateport SearchPane
+\i (02:16:03) updateport VisibilityPane
+\i (02:16:03) updateport PropPane
+\i (02:16:03) ucpedit 
+\i (02:16:03) updateport VisibilityPane
+\i (02:16:05) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (02:16:05) ucp_shape_create_dyn_dim_mode 
+\i (02:16:05) updateport VisibilityPane
+\i (02:16:05) ucpedit 
+\i (02:16:06) updateport VisibilityPane
+\i (02:16:07) undo 
+\i (02:16:07) trapsize 482
+\i (02:16:07) updateport ReportsPane
+\i (02:16:07) updateport SearchPane
+\i (02:16:07) updateport VisibilityPane
+\i (02:16:07) updateport PropPane
+\i (02:16:08) ucpedit 
+\i (02:16:08) updateport VisibilityPane
+\i (02:16:12) pick grid -0.8386 -0.3663
+\t (02:16:12) last pick:  -0.8386 -0.3663
+\i (02:16:12) ucp_shape_create_dyn_dim 
+\t (02:16:12) last pick:  -0.8386 -0.3663
+\i (02:16:13) prepopup -0.8386 -0.3663
+\i (02:16:15) pick grid -0.8386 -0.3663
+\t (02:16:15) last pick:  -0.8386 -0.3663
+\i (02:16:17) esc 
+\e (02:16:17) ERROR(SPMHDB-67): The coordinate buffer is incomplete.
+\i (02:16:17) ucpedit 
+\i (02:16:17) updateport VisibilityPane
+\i (02:16:18) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (02:16:18) ucp_selection_mode 
+\i (02:16:18) ucpedit 
+\i (02:16:18) updateport VisibilityPane
+\i (02:16:19) pick grid -0.8482 -0.9928
+\t (02:16:19) last pick:  -0.8482 -0.9928
+\i (02:16:19) ucp_shape_edit_mode 
+\i (02:16:19) updateport ReportsPane
+\i (02:16:19) updateport SearchPane
+\i (02:16:19) updateport VisibilityPane
+\i (02:16:19) updateport PropPane
+\i (02:16:19) ucpedit 
+\i (02:16:19) prepopup -0.8675 -0.9831
+\i (02:16:20) pop dyn_option_select @:@Delete 
+\i (02:16:20) ucp_delete 
+\i (02:16:20) updateport ReportsPane
+\i (02:16:20) updateport SearchPane
+\i (02:16:20) updateport VisibilityPane
+\i (02:16:20) updateport PropPane
+\i (02:16:20) ucpedit 
+\i (02:16:22) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (02:16:22) ucp_shape_create_dyn_dim_mode 
+\i (02:16:22) updateport VisibilityPane
+\i (02:16:22) ucpedit 
+\i (02:16:22) updateport VisibilityPane
+\i (02:16:26) drag_start grid 0.0000 0.0096
+\i (02:16:26) drag_stop 0.0000 0.0193
+\i (02:16:28) drag_start grid -0.0193 0.0193
+\i (02:16:28) drag_stop -0.0193 0.0096
+\i (02:16:34) pick grid 0.0000 -0.0096
+\t (02:16:34) last pick:  0.0000 -0.0096
+\i (02:16:34) ucp_shape_create_dyn_dim 
+\t (02:16:34) last pick:  0.0000 -0.0096
+\i (02:17:41) pick grid point 1.45 0.8 
+\t (02:17:41) last pick:  1.4500 0.8000
+\i (02:17:41) updateport ReportsPane
+\i (02:17:41) updateport SearchPane
+\i (02:17:41) updateport PropPane
+\i (02:17:41) ucpedit 
+\i (02:17:41) updateport VisibilityPane
+\i (02:17:47) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton leftClicked
+\i (02:17:47) ucp_add_pin_search_mode 
+\i (02:17:47) ucpedit 
+\i (02:17:47) QtSignal UCP_Add_Search_Pin m_libTableView dataChanged 0 0 100R110
+\i (02:17:48) updateport VisibilityPane
+\i (02:18:18) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 614 0 614 1 614 2
+\i (02:18:18) QtSignal UCP_Add_Search_Pin m_libTableView clicked 614 0
+\i (02:18:20) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 614 0 614 1 614 2
+\i (02:18:20) QtSignal UCP_Add_Search_Pin m_libTableView clicked 614 0
+\i (02:18:20) QtSignal UCP_Add_Search_Pin m_libTableView doubleClicked 614 0
+\i (02:18:21) ucp_add_pin 
+\t (02:18:21) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:18:21) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:18:21) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:18:41) esc 
+\i (02:18:41) updateport ReportsPane
+\i (02:18:41) updateport SearchPane
+\i (02:18:41) updateport PropPane
+\i (02:18:41) ucpedit 
+\i (02:18:41) updateport VisibilityPane
+\i (02:18:43) QtSignal Allegro_Command_Toolbar AQCommandToolbarShapeCreateDynDimButton leftClicked
+\i (02:18:43) ucp_shape_create_dyn_dim_mode 
+\i (02:18:43) updateport VisibilityPane
+\i (02:18:43) ucpedit 
+\i (02:18:43) updateport VisibilityPane
+\i (02:19:17) QtSignal UCPShapeAddViaDynDim ClassesDropDownComboBox CurrentIndexChanged Silkscreen
+\i (02:19:17) QtSignal UCPShapeAddViaDynDim ClassesDropDownComboBox activated Silkscreen
+\i (02:19:17) ucp_shape_create_dyn_dim_mode 
+\i (02:19:17) updateport VisibilityPane
+\i (02:19:17) ucpedit 
+\i (02:19:17) updateport VisibilityPane
+\i (02:19:19) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox CurrentIndexChanged "Silkscreen_Top"
+\i (02:19:19) QtSignal UCPShapeAddViaDynDim SubclassesDropDownComboBox activated "Silkscreen_Top"
+\i (02:19:19) ucp_shape_create_dyn_dim_mode 
+\i (02:19:19) updateport VisibilityPane
+\i (02:19:19) ucpedit 
+\i (02:19:19) updateport VisibilityPane
+\t (02:19:34) Performing Auto-Backup...
+\t (02:19:35) Auto-Backup successful
+\i (02:19:35) updateport ReportsPane
+\i (02:19:35) updateport VisibilityPane
+\i (02:19:35) updateport PropPane
+\i (02:28:16) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton rightClicked
+\i (02:28:17) QtSignal AddPinPopUpMenu Add_Pin_using_Search clicked
+\i (02:28:17) ucp_add_pin_search_mode 
+\i (02:28:17) ucpedit 
+\i (02:28:17) QtSignal UCP_Add_Search_Pin m_libTableView dataChanged 0 0 100R110
+\i (02:28:17) updateport VisibilityPane
+\i (02:28:24) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 614 0 614 1 614 2
+\i (02:28:24) QtSignal UCP_Add_Search_Pin m_libTableView clicked 614 0
+\i (02:28:26) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 614 0 614 1 614 2
+\i (02:28:26) QtSignal UCP_Add_Search_Pin m_libTableView clicked 614 0
+\i (02:28:26) QtSignal UCP_Add_Search_Pin m_libTableView doubleClicked 614 0
+\i (02:28:26) ucp_add_pin 
+\t (02:28:26) UNDO_DEBUG: _any_db_mods: use the following to break in bufpend_ur or bufput_ur
+\t (02:28:26) UNDO_DEBUG: _any_db_mods: mask.state 1 rec_size 2192 active_id 1 count 2
+\t (02:28:26) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:28:26) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:28:26) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:28:28) ucp_rotate_cw 
+\i (02:28:29) updateport ReportsPane
+\i (02:28:29) updateport SearchPane
+\i (02:28:29) updateport PropPane
+\i (02:28:29) ucpedit 
+\i (02:28:29) updateport VisibilityPane
+\i (02:28:39) pick grid -1.0024 -1.1759
+\t (02:28:39) last pick:  -1.0024 -1.1759
+\i (02:28:39) ucp_add_pin 
+\t (02:28:39) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:28:39) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:28:39) updateport ReportsPane
+\i (02:28:39) updateport SearchPane
+\i (02:28:39) updateport VisibilityPane
+\i (02:28:39) updateport PropPane
+\i (02:28:47) esc 
+\i (02:28:47) updateport ReportsPane
+\i (02:28:47) updateport SearchPane
+\i (02:28:47) updateport PropPane
+\i (02:28:47) ucpedit 
+\i (02:28:47) updateport ReportsPane
+\i (02:28:47) updateport SearchPane
+\i (02:28:47) updateport VisibilityPane
+\i (02:28:47) updateport PropPane
+\i (02:28:48) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (02:28:48) ucp_selection_mode 
+\i (02:28:48) updateport ReportsPane
+\i (02:28:48) updateport SearchPane
+\i (02:28:48) updateport PropPane
+\i (02:28:48) ucpedit 
+\i (02:28:48) updateport ReportsPane
+\i (02:28:48) updateport SearchPane
+\i (02:28:48) updateport VisibilityPane
+\i (02:28:48) updateport PropPane
+\i (02:28:49) pick grid -0.7422 -1.1663
+\t (02:28:49) last pick:  -0.7422 -1.1663
+\i (02:28:49) updateport ReportsPane
+\i (02:28:49) updateport SearchPane
+\i (02:28:49) updateport PropPane
+\i (02:28:58) QtSignal {MainWorkSpace.PropertyTab} PropertyGeneralWidget PropertyPinNumber editingFinished +
+\i (02:28:58) QtSignal 1
+\i (02:28:58) updateport ReportsPane
+\i (02:28:58) updateport SearchPane
+\i (02:28:58) updateport PropPane
+\i (02:28:58) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox EditingFinished +
+\i (02:28:58) QtSignal "0.000°"
+\i (02:29:00) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox CurrentIndexChanged +
+\i (02:29:00) QtSignal "90.000"
+\i (02:29:00) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox activated +
+\i (02:29:00) QtSignal "90.000"
+\i (02:29:00) updateport ReportsPane
+\i (02:29:00) updateport SearchPane
+\i (02:29:00) updateport PropPane
+\i (02:29:39) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (02:29:39) QtSignal "+0.05"
+\i (02:29:39) updateport ReportsPane
+\i (02:29:39) updateport SearchPane
+\i (02:29:39) updateport PropPane
+\i (02:34:26) pick grid 2.7663 -1.9952
+\t (02:34:26) last pick:  2.7663 -1.9952
+\i (02:34:30) pick grid 1.3783 -2.1012
+\t (02:34:30) last pick:  1.3783 -2.1012
+\i (02:34:32) pick grid 1.5518 -1.9566
+\t (02:34:32) last pick:  1.5518 -1.9566
+\i (02:35:10) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton leftClicked
+\i (02:35:10) ucp_add_pin_search_mode 
+\i (02:35:10) ucpedit 
+\i (02:35:10) QtSignal UCP_Add_Search_Pin m_libTableView dataChanged 0 0 100R110
+\i (02:35:10) updateport VisibilityPane
+\i (02:35:11) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 614 0 614 1 614 2
+\i (02:35:11) QtSignal UCP_Add_Search_Pin m_libTableView clicked 614 0
+\i (02:35:12) QtSignal UCP_Add_Search_Pin m_libTableView selectionChanged 614 0 614 1 614 2
+\i (02:35:12) QtSignal UCP_Add_Search_Pin m_libTableView clicked 614 0
+\i (02:35:13) QtSignal UCP_Add_Search_Pin m_libTableView doubleClicked 614 0
+\i (02:35:13) ucp_add_pin 
+\t (02:35:13) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:35:13) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\t (02:35:13) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:35:16) pick grid 0.0771 -1.2916
+\t (02:35:16) last pick:  0.0771 -1.2916
+\t (02:35:16) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:35:16) updateport ReportsPane
+\i (02:35:16) updateport SearchPane
+\i (02:35:16) updateport PropPane
+\i (02:35:18) pick grid 1.6964 -1.3783
+\t (02:35:18) last pick:  1.6964 -1.3783
+\t (02:35:18) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:35:18) updateport ReportsPane
+\i (02:35:18) updateport SearchPane
+\i (02:35:18) updateport PropPane
+\i (02:35:20) pick grid 0.8867 1.2145
+\t (02:35:20) last pick:  0.8867 1.2145
+\t (02:35:20) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:35:20) updateport ReportsPane
+\i (02:35:20) updateport SearchPane
+\i (02:35:20) updateport PropPane
+\i (02:35:21) pick grid -0.8578 1.2434
+\t (02:35:21) last pick:  -0.8578 1.2434
+\t (02:35:21) Using 'SMD_RECTANGLE_1D22_0D52.pad'.
+\i (02:35:21) updateport ReportsPane
+\i (02:35:21) updateport SearchPane
+\i (02:35:21) updateport PropPane
+\i (02:35:23) esc 
+\i (02:35:23) updateport ReportsPane
+\i (02:35:23) updateport SearchPane
+\i (02:35:23) updateport PropPane
+\i (02:35:23) ucpedit 
+\i (02:35:23) updateport ReportsPane
+\i (02:35:23) updateport SearchPane
+\i (02:35:23) updateport VisibilityPane
+\i (02:35:23) updateport PropPane
+\i (02:35:24) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (02:35:24) ucp_selection_mode 
+\i (02:35:24) updateport ReportsPane
+\i (02:35:24) updateport SearchPane
+\i (02:35:24) updateport PropPane
+\i (02:35:24) ucpedit 
+\i (02:35:24) updateport ReportsPane
+\i (02:35:24) updateport SearchPane
+\i (02:35:24) updateport VisibilityPane
+\i (02:35:24) updateport PropPane
+\i (02:35:25) pick grid 0.4048 -1.4169
+\t (02:35:25) last pick:  0.4048 -1.4169
+\i (02:35:25) updateport ReportsPane
+\i (02:35:25) updateport SearchPane
+\i (02:35:25) updateport PropPane
+\i (02:35:30) QtSignal {MainWorkSpace.PropertyTab} PropertyGeneralWidget PropertyPinNumber editingFinished +
+\i (02:35:30) QtSignal 2
+\i (02:35:30) updateport ReportsPane
+\i (02:35:30) updateport SearchPane
+\i (02:35:30) updateport PropPane
+\i (02:35:32) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (02:35:32) QtSignal 0
+\i (02:35:33) updateport ReportsPane
+\i (02:35:33) updateport SearchPane
+\i (02:35:33) updateport VisibilityPane
+\i (02:35:33) updateport PropPane
+\i (02:35:40) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox EditingFinished +
+\i (02:35:40) QtSignal "0.000°"
+\i (02:35:41) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox CurrentIndexChanged +
+\i (02:35:41) QtSignal "90.000"
+\i (02:35:41) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox activated +
+\i (02:35:41) QtSignal "90.000"
+\i (02:35:41) updateport ReportsPane
+\i (02:35:41) updateport SearchPane
+\i (02:35:41) updateport PropPane
+\i (02:36:00) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (02:36:00) QtSignal "+0.125"
+\i (02:36:00) updateport ReportsPane
+\i (02:36:00) updateport SearchPane
+\i (02:36:00) updateport PropPane
+\i (02:36:04) pick grid 2.0916 -1.5133
+\t (02:36:04) last pick:  2.0916 -1.5133
+\i (02:36:04) updateport ReportsPane
+\i (02:36:04) updateport SearchPane
+\i (02:36:04) updateport PropPane
+\i (02:36:07) QtSignal {MainWorkSpace.PropertyTab} PropertyGeneralWidget PropertyPinNumber editingFinished +
+\i (02:36:07) QtSignal 3
+\i (02:36:07) updateport ReportsPane
+\i (02:36:07) updateport SearchPane
+\i (02:36:07) updateport PropPane
+\i (02:36:40) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationXInput editingFinished +
+\i (02:36:40) QtSignal "-0.75"
+\i (02:36:40) updateport ReportsPane
+\i (02:36:40) updateport SearchPane
+\i (02:36:40) updateport PropPane
+\i (02:36:43) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox EditingFinished +
+\i (02:36:43) QtSignal "0.000°"
+\i (02:36:44) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox CurrentIndexChanged +
+\i (02:36:44) QtSignal "90.000"
+\i (02:36:44) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyRotateCmBox activated +
+\i (02:36:44) QtSignal "90.000"
+\i (02:36:44) updateport ReportsPane
+\i (02:36:44) updateport SearchPane
+\i (02:36:44) updateport PropPane
+\i (02:36:50) QtSignal {MainWorkSpace.PropertyTab} PropertyLocationWidget PropertyLocationYInput editingFinished +
+\i (02:36:50) QtSignal "+0.2"
+\i (02:36:50) updateport ReportsPane
+\i (02:36:50) updateport SearchPane
+\i (02:36:50) updateport PropPane
+\i (02:36:55) pick grid 1.3205 1.3301
+\t (02:36:55) last pick:  1.3205 1.3301
+\i (02:36:55) updateport ReportsPane
+\i (02:36:55) updateport SearchPane
+\i (02:36:55) updateport PropPane
+\i (02:36:59) QtSignal {MainWorkSpace.PropertyTab} PropertyGeneralWidget PropertyPinNumber editingFinished +
+\i (02:36:59) QtSignal 4
+\i (02:36:59) updateport ReportsPane
+\i (02:36:59) updateport SearchPane
+\i (02:36:59) updateport PropPane
+\i (02:38:40) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton rightClicked
+\i (02:38:45) QtSignal AddPinPopUpMenu Add_Pad_Wizard clicked
+\i (02:38:45) ucp_add_pad_wizard_mode 
+\i (02:38:45) updateport ReportsPane
+\i (02:38:45) updateport SearchPane
+\i (02:38:45) updateport PropPane
+\i (02:38:45) ucpedit 
+\i (02:38:45) QtSignal UCP_Add_Pad_Wizard m_typeOptions CurrentIndexChanged 0
+\i (02:38:45) QtSignal surfaceWidget m_PadShapesList itemSelectionChanged Circle
+\i (02:38:45) QtSignal surfaceWidget m_PadShapesList currentRowChanged 0
+\i (02:38:45) QtSignal throughHoleWidget m_throughHoleType CurrentIndexChanged 1
+\i (02:38:45) updateport ReportsPane
+\i (02:38:45) updateport SearchPane
+\i (02:38:45) updateport VisibilityPane
+\i (02:38:45) updateport PropPane
+\i (02:38:50) QtSignal surfaceWidget m_PadShapesList currentRowChanged 3
+\i (02:38:50) QtSignal surfaceWidget m_PadShapesList itemSelectionChanged Rectangle
+\i (02:38:50) QtSignal surfaceWidget m_PadShapesList itemClicked Rectangle
+\i (02:40:55) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton leftClicked
+\i (02:40:55) ucp_add_pad_wizard_mode 
+\i (02:40:55) updateport ReportsPane
+\i (02:40:55) updateport SearchPane
+\i (02:40:55) updateport PropPane
+\i (02:40:55) ucpedit 
+\i (02:40:56) updateport ReportsPane
+\i (02:40:56) updateport SearchPane
+\i (02:40:56) updateport VisibilityPane
+\i (02:40:56) updateport PropPane
+\i (02:40:56) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton leftClicked
+\i (02:40:56) ucp_add_pad_wizard_mode 
+\i (02:40:56) updateport ReportsPane
+\i (02:40:56) updateport SearchPane
+\i (02:40:56) updateport PropPane
+\i (02:40:56) ucpedit 
+\i (02:40:57) updateport ReportsPane
+\i (02:40:57) updateport SearchPane
+\i (02:40:57) updateport VisibilityPane
+\i (02:40:57) updateport PropPane
+\i (02:40:57) QtSignal Allegro_Command_Toolbar AQCommandToolbarAddPinSearchButton rightClicked
+\i (02:40:59) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (02:40:59) ucp_selection_mode 
+\i (02:41:00) updateport ReportsPane
+\i (02:41:00) updateport SearchPane
+\i (02:41:00) updateport PropPane
+\i (02:41:00) ucpedit 
+\i (02:41:00) updateport ReportsPane
+\i (02:41:00) updateport SearchPane
+\i (02:41:00) updateport VisibilityPane
+\i (02:41:00) updateport PropPane
+\i (02:41:00) QtSignal Allegro_Command_Toolbar AQCommandToolbarSelectButton leftClicked
+\i (02:41:00) ucp_selection_mode 
+\i (02:41:00) updateport ReportsPane
+\i (02:41:00) updateport SearchPane
+\i (02:41:00) updateport PropPane
+\i (02:41:00) ucpedit 
+\i (02:41:00) updateport ReportsPane
+\i (02:41:00) updateport SearchPane
+\i (02:41:00) updateport VisibilityPane
+\i (02:41:00) updateport PropPane
+\i (02:41:17) pick grid 1.2723 1.1759
+\t (02:41:17) last pick:  1.2723 1.1759
+\i (02:41:17) updateport ReportsPane
+\i (02:41:17) updateport SearchPane
+\i (02:41:17) updateport PropPane
+\i (02:41:28) save_as 
+\i (02:41:59) fillin "max1555_ezk_undone.dra"
+\e (02:42:00) ERROR(SPMHGE-7): Error(s) occurred, check logfile.
+\i (02:42:00) updateport ReportsPane
+\i (02:42:00) updateport SearchPane
+\i (02:42:01) updateport VisibilityPane
+\w (02:42:01) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (02:42:01) updateport CMPanelPort
+\i (02:42:01) updateport PropPane
+\i (02:42:01) ucpedit 
+\i (02:42:01) updateport ReportsPane
+\i (02:42:01) updateport SearchPane
+\i (02:42:01) updateport VisibilityPane
+\i (02:42:01) updateport PropPane
+\i (02:42:16) trapsize 308
+\i (02:42:16) trapsize 482
+\i (07:52:45) trapsize 308
+\i (07:52:45) trapsize 482
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (07:52:50) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\t (07:53:07)     Journal end - Wed Dec 30 18:40:08 2026

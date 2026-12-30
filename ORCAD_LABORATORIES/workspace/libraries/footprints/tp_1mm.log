@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : tp_1mm.dra                                    )
+(    Software Version : 26.1P001                                      )
+(    Date/Time        : Wed Dec 30 11:29:48 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Cadence/GITGERSI/ORCAD_LABORATORIES/workspace/libraries/footprints
+    Name      = tp_1mm.psm
+    User      = User
+    Machine   = WINDOWS-MPOJ8Q6
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+
