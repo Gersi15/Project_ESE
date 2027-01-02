@@ -1,63 +1,95 @@
 \t (00:00:00) padstack_editor 26.1 P001 (4490145) [10/1/2026] Windows SPB 64-bit Edition
-\t (00:00:00)     Journal start - Wed Dec 30 11:31:04 2026
-\t (00:00:00)         Host=WINDOWS-MPOJ8Q6 User=User Pid=13964 CPUs=4
-\t (00:00:00) CmdLine= padstack_editor -mpssession User -symbol
+\t (00:00:00)     Journal start - Wed Dec 30 21:23:48 2026
+\t (00:00:00)         Host=DESKTOP-BVG5ITN User=gersi Pid=16348 CPUs=16
+\t (00:00:00) CmdLine= padstack_editor -mpssession gersi -symbol
 \t (00:00:00) 
-\d (00:00:04) QtSignal MainWindow Units CurrentIndexChanged Millimeter
-\d (00:00:07) QtFillin Yes
-\w (00:00:07) WARNING(SPMHUT-48): Scaled value has been rounded off.
-\d (00:07:52) QtSignal MainWindow Open triggered
-\d (00:07:59) QtFillin No
-\d (00:08:54) QtSignal GuidedTabsParent PadstackTypes currentRowChanged 1
-\d (00:08:54) QtSignal GuidedTabsParent PadstackTypes itemSelectionChanged "SMD Pin"
-\d (00:08:54) QtSignal GuidedTabsParent PadstackTypes itemClicked "SMD Pin"
-\d (00:08:57) QtSignal GuidedTabsParent PadstackTypes itemClicked "SMD Pin"
-\d (00:09:00) QtSignal GuidedTabsParent NewPads currentRowChanged 3
-\d (00:09:00) QtSignal GuidedTabsParent NewPads itemSelectionChanged Rectangle
-\d (00:09:00) QtSignal GuidedTabsParent NewPads itemClicked Rectangle
-\d (00:09:01) QtSignal GuidedTabsParent NewPads currentRowChanged 4
-\d (00:09:01) QtSignal GuidedTabsParent NewPads itemSelectionChanged "Rounded Rectangle"
-\d (00:09:01) QtSignal GuidedTabsParent NewPads itemClicked "Rounded Rectangle"
-\d (00:10:41) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
-\d (00:13:55) QtSignal GuidedDesignLayersTab LayersTable cellClicked 0 "Regular Pad" 0 2
-\d (00:18:02) QtSignal GuidedDesignLayersTab PadWidth editingFinished "1.1000"
-\d (00:18:02) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:18:09) QtSignal GuidedDesignLayersTab PadHeight editingFinished "0.6000"
-\d (00:18:09) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:18:28) QtSignal GuidedDesignLayersTab PadRadius editingFinished "0.0500"
-\d (00:18:28) QtSignal GuidedTabsParent GuidedDesignLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:18:38) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
-\d (00:18:40) QtSignal GuidedMaskLayersTab LayersTable cellClicked 0 "Regular Pad" 0 1
-\d (00:18:48) QtSignal GuidedMaskLayersTab PadWidth editingFinished "1.2400"
-\d (00:18:48) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:18:58) QtSignal GuidedMaskLayersTab PadHeight editingFinished "0.7400"
-\d (00:18:58) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:19:03) QtSignal GuidedMaskLayersTab PadRadius editingFinished "0.0500"
-\d (00:19:03) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:19:39) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged 2 "Regular Pad"
-\d (00:19:39) QtSignal GuidedMaskLayersTab LayersTable cellClicked 2 "Regular Pad" 2 1
-\d (00:19:40) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged 0 "Regular Pad"
-\d (00:19:40) QtSignal GuidedMaskLayersTab LayersTable cellClicked 0 "Regular Pad" 0 1
-\d (00:19:42) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged 2 "Regular Pad"
-\d (00:19:42) QtSignal GuidedMaskLayersTab LayersTable cellClicked 2 "Regular Pad" 2 1
-\d (00:19:56) QtSignal GuidedMaskLayersTab PadWidth editingFinished "1.1000"
-\d (00:19:56) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:19:58) QtSignal GuidedMaskLayersTab PadHeight editingFinished "0.6000"
-\d (00:19:58) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:20:00) QtSignal GuidedMaskLayersTab PadRadius editingFinished "0.0500"
-\d (00:20:00) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:20:05) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged 4 "Regular Pad"
-\d (00:20:05) QtSignal GuidedMaskLayersTab LayersTable cellClicked 4 "Regular Pad" 4 1
-\d (00:21:03) QtSignal GuidedMaskLayersTab PadWidth editingFinished "1.1000"
-\d (00:21:03) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:21:05) QtSignal GuidedMaskLayersTab PadHeight editingFinished "0.6000"
-\d (00:21:05) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:21:07) QtSignal GuidedMaskLayersTab PadRadius editingFinished "0.0500"
-\d (00:21:07) QtSignal GuidedTabsParent GuidedMaskLayersTab keyPressEvent 16777220 0 false 1 ""
-\d (00:21:18) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged
-\d (00:21:33) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
-\d (00:21:36) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
-\d (00:21:52) QtSignal MainWindow SaveAs triggered
-\d (00:22:13) QtFillin "smd_rectangle_1d1_0d6.pad"
-\d (00:22:21) QtSignal MainWindow Exit triggered
-\t (00:22:21)     Journal end - Wed Dec 30 11:53:25 2026
+\d (00:00:03) QtSignal MainWindow New triggered
+\d (00:00:20) QtSignal fileNewDialog dirPath editingFinished "smd_2d4_1d45"
+\d (00:00:21) QtSignal fileNewDialog dataCombo CurrentIndexChanged "SMD Pin"
+\d (00:00:22) QtSignal fileNewDialog OK clicked
+\d (00:00:25) QtSignal GuidedTabsParent NewPads currentRowChanged 3
+\d (00:00:25) QtSignal GuidedTabsParent NewPads itemSelectionChanged Rectangle
+\d (00:00:26) QtSignal GuidedTabsParent NewPads itemClicked Rectangle
+\d (00:00:27) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:00:28) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged 2 "Regular Pad"
+\d (00:00:28) QtSignal GuidedMaskLayersTab LayersTable cellClicked 2 "Regular Pad" 2 1
+\d (00:00:33) QtSignal GuidedMaskLayersTab PadShape CurrentIndexChanged Flash
+\d (00:00:34) QtSignal GuidedMaskLayersTab PadFlashBrowse clicked
+\d (00:00:35) QtSignal FlashSymbolBrowser SymbolsList selectionChanged ab00
+\d (00:00:35) QtSignal FlashSymbolBrowser SymbolsList selectionChanged "ina333_stencil"
+\d (00:00:35) QtSignal FlashSymbolBrowser SymbolsList clicked "ina333_stencil"
+\e (00:00:35) ERROR(SPMHDB-181): The current version of software is unable to open design C:/Cadence/GITGERSI/Project_ESE/ORCAD_LABORATORIES/workspace/libraries/footprints/ina333_stencil.fsm.
+The design was last saved using version 17.2 and must be updated using DB Doctor. [help]
+\e (00:00:35) ERROR(SPMHDB-181): The current version of software is unable to open design C:/Cadence/GITGERSI/Project_ESE/ORCAD_LABORATORIES/workspace/libraries/footprints/ina333_stencil.fsm.
+The design was last saved using version 17.2 and must be updated using DB Doctor. [help]
+\e (00:00:35) ERROR(SPMHDB-181): The current version of software is unable to open design C:/Cadence/GITGERSI/Project_ESE/ORCAD_LABORATORIES/workspace/libraries/footprints/ina333_stencil.fsm.
+The design was last saved using version 17.2 and must be updated using DB Doctor. [help]
+\e (00:00:35) ERROR(SPMHDB-181): The current version of software is unable to open design C:/Cadence/GITGERSI/Project_ESE/ORCAD_LABORATORIES/workspace/libraries/footprints/ina333_stencil.fsm.
+The design was last saved using version 17.2 and must be updated using DB Doctor. [help]
+\d (00:00:37) QtSignal FlashSymbolBrowser OK clicked
+\e (00:00:37) ERROR(SPMHDB-181): The current version of software is unable to open design C:/Cadence/GITGERSI/Project_ESE/ORCAD_LABORATORIES/workspace/libraries/footprints/ina333_stencil.fsm.
+The design was last saved using version 17.2 and must be updated using DB Doctor. [help]
+\d (00:00:37) QtSignal FlashSymbolBrowser OK clicked
+\e (00:00:37) ERROR(SPMHDB-181): The current version of software is unable to open design C:/Cadence/GITGERSI/Project_ESE/ORCAD_LABORATORIES/workspace/libraries/footprints/ina333_stencil.fsm.
+The design was last saved using version 17.2 and must be updated using DB Doctor. [help]
+\d (00:00:37) QtSignal FlashSymbolBrowser OK clicked
+\e (00:00:37) ERROR(SPMHDB-181): The current version of software is unable to open design C:/Cadence/GITGERSI/Project_ESE/ORCAD_LABORATORIES/workspace/libraries/footprints/ina333_stencil.fsm.
+The design was last saved using version 17.2 and must be updated using DB Doctor. [help]
+\d (00:00:40) QtSignal FlashSymbolBrowser Cancel clicked
+\d (00:00:41) QtSignal GuidedDesignLayersTab LayersTable itemSelectionChanged 0 "Layer Name"
+\d (00:00:41) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\d (00:00:43) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:00:43) QtSignal GuidedTabsParent GuidedTabs currentChanged Options
+\d (00:00:44) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:00:52) QtSignal MainWindow Open triggered
+\d (00:00:53) QtFillin Cancel
+\d (00:00:58) QtSignal MainWindow PadstackLibraryBrowser triggered
+\d (00:00:59) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:00) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:01) QtSignal PadstackBrowser PadstacksList selectionChanged
+\d (00:01:11) QtSignal GuidedMaskLayersTab LayersTable itemSelectionChanged
+\d (00:01:14) QtSignal GuidedTabsParent GuidedTabs currentChanged Drill
+\d (00:01:23) QtSignal MainWindow Exit triggered
+\t (00:01:23)     Journal end - Wed Dec 30 21:25:11 2026
